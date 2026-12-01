@@ -4712,13 +4712,15 @@
       }
     },
     "2603.08705": {
-      "latest_version": 4,
+      "latest_version": 5,
       "versions": [
-        4
+        4,
+        5
       ],
       "sent_versions": [],
       "version_months": {
-        "4": "2026-09"
+        "4": "2026-09",
+        "5": "2026-12"
       }
     },
     "2603.23080": {
@@ -4772,13 +4774,15 @@
       }
     },
     "2606.16716": {
-      "latest_version": 2,
+      "latest_version": 3,
       "versions": [
-        2
+        2,
+        3
       ],
       "sent_versions": [],
       "version_months": {
-        "2": "2026-09"
+        "2": "2026-09",
+        "3": "2026-12"
       }
     },
     "2606.26263": {
@@ -7796,15 +7800,17 @@
       }
     },
     "2609.16990": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-09"
+        "1": "2026-09",
+        "2": "2026-12"
       }
     },
     "2609.17077": {
@@ -11766,17 +11772,19 @@
       }
     },
     "2609.28583": {
-      "latest_version": 2,
+      "latest_version": 3,
       "versions": [
         1,
-        2
+        2,
+        3
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
         "1": "2026-09",
-        "2": "2026-10"
+        "2": "2026-10",
+        "3": "2026-12"
       }
     },
     "2609.28596": {
@@ -13124,15 +13132,17 @@
       }
     },
     "2609.32277": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-09"
+        "1": "2026-09",
+        "2": "2026-12"
       }
     },
     "2609.32412": {
@@ -17196,15 +17206,17 @@
       }
     },
     "2610.09049": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-10"
+        "1": "2026-10",
+        "2": "2026-12"
       }
     },
     "2610.09143": {
@@ -19116,13 +19128,15 @@
       }
     },
     "2512.12927": {
-      "latest_version": 2,
+      "latest_version": 3,
       "versions": [
-        2
+        2,
+        3
       ],
       "sent_versions": [],
       "version_months": {
-        "2": "2026-10"
+        "2": "2026-10",
+        "3": "2026-12"
       }
     },
     "2601.02507": {
@@ -19176,15 +19190,17 @@
       }
     },
     "2606.16640": {
-      "latest_version": 3,
+      "latest_version": 4,
       "versions": [
         2,
-        3
+        3,
+        4
       ],
       "sent_versions": [],
       "version_months": {
         "2": "2026-10",
-        "3": "2026-10"
+        "3": "2026-10",
+        "4": "2026-12"
       }
     },
     "2606.22598": {
@@ -22128,13 +22144,15 @@
       }
     },
     "2606.11294": {
-      "latest_version": 2,
+      "latest_version": 3,
       "versions": [
-        2
+        2,
+        3
       ],
       "sent_versions": [],
       "version_months": {
-        "2": "2026-10"
+        "2": "2026-10",
+        "3": "2026-12"
       }
     },
     "2610.26652": {
@@ -24020,15 +24038,17 @@
       }
     },
     "2610.33179": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-10"
+        "1": "2026-10",
+        "2": "2026-12"
       }
     },
     "2610.33905": {
@@ -24056,15 +24076,17 @@
       }
     },
     "2610.35007": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-10"
+        "1": "2026-10",
+        "2": "2026-12"
       }
     },
     "2610.35384": {
@@ -25308,15 +25330,17 @@
       }
     },
     "2610.38887": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-10"
+        "1": "2026-10",
+        "2": "2026-12"
       }
     },
     "2610.39052": {
@@ -27838,15 +27862,17 @@
       }
     },
     "2611.03970": {
-      "latest_version": 1,
+      "latest_version": 3,
       "versions": [
-        1
+        1,
+        3
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-11",
+        "3": "2026-12"
       }
     },
     "2611.03977": {
@@ -28384,15 +28410,17 @@
       }
     },
     "2611.04237": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-11",
+        "2": "2026-12"
       }
     },
     "2506.13310": {
@@ -29790,27 +29818,31 @@
       }
     },
     "2611.12698": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-11",
+        "2": "2026-12"
       }
     },
     "2611.12715": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-11",
+        "2": "2026-12"
       }
     },
     "2611.12802": {
@@ -30544,15 +30576,17 @@
       }
     },
     "2611.13261": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-11",
+        "2": "2026-12"
       }
     },
     "2611.13444": {
@@ -30768,15 +30802,17 @@
       }
     },
     "2611.14031": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-11",
+        "2": "2026-12"
       }
     },
     "2611.14151": {
@@ -31032,15 +31068,17 @@
       }
     },
     "2611.16364": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-11",
+        "2": "2026-12"
       }
     },
     "2611.16823": {
@@ -34144,15 +34182,17 @@
       }
     },
     "2611.24501": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-11",
+        "2": "2026-12"
       }
     },
     "2611.24621": {
@@ -34316,13 +34356,15 @@
       }
     },
     "2611.14212": {
-      "latest_version": 2,
+      "latest_version": 3,
       "versions": [
-        2
+        2,
+        3
       ],
       "sent_versions": [],
       "version_months": {
-        "2": "2026-11"
+        "2": "2026-11",
+        "3": "2026-12"
       }
     },
     "2603.02120": {
@@ -34406,15 +34448,17 @@
       }
     },
     "2611.31414": {
-      "latest_version": 1,
+      "latest_version": 2,
       "versions": [
-        1
+        1,
+        2
       ],
       "sent_versions": [
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-11",
+        "2": "2026-12"
       }
     },
     "2611.31433": {
@@ -36172,6 +36216,20 @@
       }
     },
     "2611.36222": {
+      "latest_version": 2,
+      "versions": [
+        1,
+        2
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-11",
+        "2": "2026-12"
+      }
+    },
+    "2611.38020": {
       "latest_version": 1,
       "versions": [
         1
@@ -36180,7 +36238,937 @@
         1
       ],
       "version_months": {
-        "1": "2026-11"
+        "1": "2026-12"
+      }
+    },
+    "2611.38150": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38154": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38169": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38457": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38944": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39093": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39128": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39299": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39454": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39494": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39785": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39791": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39975": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.40214": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41150": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41448": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41655": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41674": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41791": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41896": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38068": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38071": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39300": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39472": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.40746": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.40904": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.40913": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41157": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41167": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41769": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2502.03521": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2602.12893": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2603.11012": {
+      "latest_version": 4,
+      "versions": [
+        4
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "4": "2026-12"
+      }
+    },
+    "2604.08673": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2604.22066": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2605.16931": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2606.18629": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2611.27861": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2611.30337": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2507.15563": {
+      "latest_version": 5,
+      "versions": [
+        5
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "5": "2026-12"
+      }
+    },
+    "2512.21328": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2603.12100": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2607.09506": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2608.22881": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2611.38119": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38144": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38180": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38613": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38926": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38928": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.38929": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39727": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39770": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39827": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39942": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39966": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.40829": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41060": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41497": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41526": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41717": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41779": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41842": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41854": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.37994": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39258": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.39452": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.40212": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.40789": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41749": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "1211.2685": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2601.15825": {
+      "latest_version": 4,
+      "versions": [
+        4
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "4": "2026-12"
+      }
+    },
+    "2603.01330": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2604.13494": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2611.28141": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2611.29939": {
+      "latest_version": 2,
+      "versions": [
+        2
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "2": "2026-12"
+      }
+    },
+    "2505.24459": {
+      "latest_version": 3,
+      "versions": [
+        3
+      ],
+      "sent_versions": [],
+      "version_months": {
+        "3": "2026-12"
+      }
+    },
+    "2611.38848": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.40423": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.41070": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
+      }
+    },
+    "2611.40777": {
+      "latest_version": 1,
+      "versions": [
+        1
+      ],
+      "sent_versions": [
+        1
+      ],
+      "version_months": {
+        "1": "2026-12"
       }
     }
   },
@@ -38650,7 +39638,75 @@
         "2611.35154v1",
         "2611.36222v1"
       ]
+    },
+    {
+      "at": "2026-12-01T11:40:42.301973+00:00",
+      "status": "accepted_pending_verification",
+      "shortCode": "b1eda0cffa7d4555b4308157eba6a702",
+      "paper_ids": [
+        "2611.38020v1",
+        "2611.38150v1",
+        "2611.38154v1",
+        "2611.38169v1",
+        "2611.38457v1",
+        "2611.38944v1",
+        "2611.39093v1",
+        "2611.39128v1",
+        "2611.39299v1",
+        "2611.39454v1",
+        "2611.39494v1",
+        "2611.39785v1",
+        "2611.39791v1",
+        "2611.39975v1",
+        "2611.40214v1",
+        "2611.41150v1",
+        "2611.41448v1",
+        "2611.41655v1",
+        "2611.41674v1",
+        "2611.41791v1",
+        "2611.41896v1",
+        "2611.38068v1",
+        "2611.38071v1",
+        "2611.39300v1",
+        "2611.39472v1",
+        "2611.40746v1",
+        "2611.40904v1",
+        "2611.40913v1",
+        "2611.41157v1",
+        "2611.41167v1",
+        "2611.41769v1",
+        "2611.38119v1",
+        "2611.38144v1",
+        "2611.38180v1",
+        "2611.38613v1",
+        "2611.38926v1",
+        "2611.38928v1",
+        "2611.38929v1",
+        "2611.39727v1",
+        "2611.39770v1",
+        "2611.39827v1",
+        "2611.39942v1",
+        "2611.39966v1",
+        "2611.40829v1",
+        "2611.41060v1",
+        "2611.41497v1",
+        "2611.41526v1",
+        "2611.41717v1",
+        "2611.41779v1",
+        "2611.41842v1",
+        "2611.41854v1",
+        "2611.37994v1",
+        "2611.39258v1",
+        "2611.39452v1",
+        "2611.40212v1",
+        "2611.40789v1",
+        "2611.41749v1",
+        "2611.38848v1",
+        "2611.40423v1",
+        "2611.41070v1",
+        "2611.40777v1"
+      ]
     }
   ],
-  "last_push_date": "2026-11-30"
+  "last_push_date": "2026-12-01"
 }
