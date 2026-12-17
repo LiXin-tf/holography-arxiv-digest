@@ -39456,6 +39456,2498 @@
           "经典引力/广义相对论"
         ]
       }
+    },
+    "2612.25293v1": {
+      "arxiv_id": "2612.25293",
+      "version": 1,
+      "title": "How to Succeed at Multi-Trace Anomalous Dimensions Without Really Trying",
+      "abstract": "We develop an AdS Hamiltonian approach to study energies of multi-particle states in $\\mathcal{N}=4$ Super Yang-Mills at large $N$ and strong coupling. We construct a many-body AdS Effective Hamiltonian for the Lagrangian operators that reproduces the known unmixed anomalous dimensions for double-trace operators at order $1/N^2$ and predicts those for triple-trace operators at both leading and subleading twist, highlighting several interesting features of this spectrum. Moreover, we show that the hidden $10d$ symmetry observed in the double-trace spectrum does not extend to the higher-trace sectors we consider.",
+      "authors": [
+        "Giulia Fardelli",
+        "A. Liam Fitzpatrick",
+        "Anastasiia Novikova",
+        "Wei Li",
+        "Anna Mei"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.944649+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25293v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25293v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.96,
+        "primary_topic": "AdS/CFT 基础与字典",
+        "secondary_topics": [],
+        "title_zh": "如何不费吹灰之力成功获得多迹反常维度",
+        "abstract_zh": "我们发展了一种 AdS 哈密顿量方法，用于研究大 N、强耦合下 N=4 超杨-米尔斯理论中多粒子态的能量。我们为拉氏量算符构造了多体 AdS 有效哈密顿量，重现了已知的双迹算符在 1/N^2 阶的无混合反常维度，并预言了三迹算符在领头和次领头 twist 下的反常维度，同时突出了该谱的几个有趣特征。此外，我们表明双迹谱中观察到的隐藏 10d 对称性并不延伸到我们所考虑的高迹扇区。",
+        "one_liner": "该文用多体 AdS 有效哈密顿量计算 N=4 SYM 中双迹与三迹算符的反常维度，并检验隐藏 10d 对称性是否推广到更高迹扇区。",
+        "keywords": [
+          "multi-trace",
+          "反常维度",
+          "AdS 哈密顿量",
+          "N=4 超杨-米尔斯",
+          "双迹算符",
+          "三迹算符",
+          "AdS/CFT"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文直接涉及用户重点标签中的 multi-trace，并属于 AdS/CFT 字典与多迹谱研究；但不涉及全息超流超导、探针膜、QNM、相变或经典引力等其余重点支线。",
+        "focus_tags": [
+          "multi-trace"
+        ]
+      }
+    },
+    "2612.25311v1": {
+      "arxiv_id": "2612.25311",
+      "version": 1,
+      "title": "Holographic correlators, contact terms and the pole expansion",
+      "abstract": "We present a method for expressing holographic momentum-space two-point functions in terms of a finite number of contact terms plus a convergent series over poles. UV divergences appear only in the contact terms, and are absorbed by the usual holographic renormalization. The series over poles is convergent, unambiguous, and scheme-independent. It gives the complete non-local part of the correlator, and can be computed independently of the contact terms. It can be easily continued to Minkowski signature and transformed to coordinate space. This method has a strong advantage over the standard one in the numerical computation of the correlator in holographic theories with a discrete spectrum. By expanding the correlator around zero-momentum we obtain an infinite number of sum rules that relate spectral data to integrals of the functions entering the background solution. We carry out this programme in the paradigmatic case of the correlation function of the topological density operator in five-dimensional (phenomenological) holographic duals of 4d Yang-Mills theory.",
+      "authors": [
+        "E. Kiritsis",
+        "F. Nitti",
+        "J. L. Raymond"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.944827+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25311v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25311v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.97,
+        "primary_topic": "AdS/CFT 基础与字典",
+        "secondary_topics": [
+          "全息 QCD/核物理"
+        ],
+        "title_zh": "全息关联函数、接触项与极点展开",
+        "abstract_zh": "本文提出一种方法，将动量空间的全息两点函数表示为有限个接触项加上关于极点的收敛级数。紫外发散只出现在接触项中，并由通常的全息重整化吸收；极点级数收敛、无歧义且与重整化方案无关，给出关联函数的完整非局域部分，并可独立于接触项计算。该方法容易解析延拓到闵可夫斯基签名并变换到坐标空间，在离散谱全息理论的关联函数数值计算中相较标准方法有明显优势。通过在零动量附近展开关联函数，可获得无穷多条求和规则，将谱数据与背景解中函数的积分联系起来。作者在四维 Yang-Mills 理论的五维（唯象）全息对偶中，以拓扑密度算符关联函数这一典型情形实施了该方案。",
+        "one_liner": "提出将全息动量空间两点函数分解为接触项加收敛极点级数的方案，并导出谱求和规则。",
+        "keywords": [
+          "全息关联函数",
+          "接触项",
+          "极点展开",
+          "全息重整化",
+          "求和规则",
+          "Yang-Mills",
+          "拓扑密度算符"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于全息关联函数与谱表示的基础方法研究，并应用于全息 Yang-Mills 对偶；与用户重点的全息超流超导、畴壁/孤子、相变成核等具体支线无直接对应。",
+        "focus_tags": []
+      }
+    },
+    "2612.25322v1": {
+      "arxiv_id": "2612.25322",
+      "version": 1,
+      "title": "Broadening of the Quantum Butterfly Front Near Maximal Chaos",
+      "abstract": "A local perturbation in a chaotic many-body system spreads behind a butterfly front. In systems with a large number $N$ of local degrees of freedom the front has a fixed shape at leading order in $1/N$. In weakly chaotic systems it is known to broaden diffusively at finite $N$, through branching at its leading edge. Near the chaos bound this process is absent: the growth of the out-of-time-order correlator (OTOC) $F$ is coherent, and the term linear in $1-F$ cancels from the squared commutator $C$. In one spatial dimension, we find that the leading finite-$N$ correction broadens the front diffusively. The OTOC is a superposition of translated copies of one front, and in a chain what broadens it are interactions between pairs of the collective modes that mediate scrambling. These occur at a uniform rate in a region of width $\\propto\\ln N$ between the two operators, which gives a front diffusion constant $D_f\\propto(\\ln N)/N$ with a coefficient fixed by a pair coupling $\\Gamma$. The edges of the region add a term of order $1/N$ without the logarithm. In the large-$q$ SYK chain we obtain $\\Gamma$ in closed form and compute the edge term for heavy operators, which can exceed the logarithmic contribution at fixed $N$ close to the chaos bound. In a CFT$_2$ the vacuum sector does not broaden at any order in $1/c$, because the mode that mediates scrambling moves with the front; in gravity this reflects the absence of propagating gravitons in three dimensions. After a $T\\bar T$ deformation the front meets stress fluctuations moving the other way, and in the sector continued from the vacuum $D_f=\\pi c\\,\\sigma_{T\\bar T}^2T^3/6$, with $\\sigma_{T\\bar T}$ the coupling of the deformation, without a logarithm. The growth of $C/(1-F)^2$ ahead of the front measures both the rate of broadening and $\\Gamma$, a signature testable in a quantum simulation of an SYK chain at moderately low temperature.",
+      "authors": [
+        "Shiyong Guo",
+        "Brian Swingle"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.stat-mech",
+        "cond-mat.str-el",
+        "quant-ph"
+      ],
+      "updated": "2026-12-17T05:36:35.944913+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25322v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25322v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.8,
+        "primary_topic": "非平衡/热化/输运/混沌/QNM",
+        "secondary_topics": [
+          "JT/SYK/AdS2/矩阵模型",
+          "黑洞/量子引力/信息",
+          "AdS/CFT 基础与字典"
+        ],
+        "title_zh": "最大混沌附近量子蝴蝶前沿的展宽",
+        "abstract_zh": "在混沌多体系统中，局域扰动会在蝴蝶前沿之后传播。在具有大量 N 个局域自由度的系统中，前沿在 1/N 领头阶具有固定形状。在弱混沌系统中，已知有限 N 时前沿会通过前缘分支而发生扩散性展宽。接近混沌上界时这一过程不存在：非时序关联函数（OTOC）F 的增长是相干的，且平方对易子 C 中线性于 1-F 的项抵消。在一维空间中，我们发现有限 N 的主导修正会使前沿发生扩散性展宽。OTOC 是一个前沿的平移副本的叠加；在链中使其展宽的是介导扰乱（scrambling）的集体模式对之间的相互作用。这些相互作用在两个算符之间宽度正比于 ln N 的区域内以均匀速率发生，给出前沿扩散常数 D_f ∝ (ln N)/N，其系数由对耦合 Γ 固定。该区域边缘贡献一个不含对数的 1/N 阶项。在大 q SYK 链中，我们得到闭式的 Γ，并计算重算符的边缘项；在固定 N 且接近混沌上界时，该边缘项可超过对数贡献。在 CFT2 中，真空扇区在任何 1/c 阶都不会展宽，因为介导 scrambling 的模式随前沿一起运动；在引力中这反映了三维没有传播引力子。经过 T Tbar 形变后，前沿会遇到向相反方向运动的应力涨落，而在从真空延拓的扇区中 D_f=π c σ_TT^2 T^3/6，其中 σ_TT 是形变耦合，且不含对数。前沿前方 C/(1-F)^2 的增长同时测量展宽速率和 Γ，这是在中等低温下 SYK 链量子模拟中可检验的特征。",
+        "one_liner": "研究近最大混沌体系中 OTOC 蝴蝶前沿的有限 N 扩散展宽，并在 SYK 链与 CFT2/TTbar 中给出解析结果和可检验特征。",
+        "keywords": [
+          "OTOC",
+          "蝴蝶前沿",
+          "最大混沌",
+          "SYK链",
+          "TTbar形变",
+          "CFT2",
+          "扩散展宽",
+          "量子混沌"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文讨论近最大混沌的 OTOC 蝴蝶前沿、SYK 链、CFT2 与 TTbar 形变，属于全息混沌/量子信息和量子引力相关方向；但不直接涉及重点支线中的全息超导、探针膜或经典引力。",
+        "focus_tags": []
+      }
+    },
+    "2612.25466v1": {
+      "arxiv_id": "2612.25466",
+      "version": 1,
+      "title": "Revisiting Optimized Path Integrals in Holography: MERA or EMERA?",
+      "abstract": "Path-integral optimization offers a distinctive route to understanding holographic tensor networks from within continuum quantum field theory. In this paper, we revisit the optimized path integral of Miyaji, Takayanagi and Watanabe, which was originally related to continuous MERA. Inspired by the geometric interpretation of tensor networks proposed by Milsted and Vidal, we turn our attention from the states prepared by the optimized path integral to the linear maps it implements between scales. Through an explicit study of the free massless scalar field on the infinite line, we argue that its more appropriate counterpart is Euclidean MERA rather than ordinary MERA. We explain why the original correspondence with cMERA could nevertheless succeed at the level of states, and discuss the physical significance of distinguishing state matching from map matching in studies of holographic geometry.",
+      "authors": [
+        "Yi-Yu Lin",
+        "Yong-Kang Li",
+        "Dong-Yu Fang"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:36:35.945095+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25466v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25466v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.93,
+        "primary_topic": "AdS/CFT 基础与字典",
+        "secondary_topics": [
+          "纠缠/复杂度/量子信息"
+        ],
+        "title_zh": "重访全息中的优化路径积分：MERA 还是 EMERA？",
+        "abstract_zh": "路径积分优化为从连续量子场论内部理解全息张量网络提供了一条独特途径。本文重新审视 Miyaji、Takayanagi 与 Watanabe 提出的优化路径积分，该工作原先将其与连续 MERA 联系起来。受 Milsted 与 Vidal 提出的张量网络几何解释启发，我们将关注点从优化路径积分所制备的态转向它在不同尺度之间实现的线性映射。通过对无限直线上的自由无质量标量场进行显式研究，我们论证其更恰当对应物是欧几里得 MERA，而非普通 MERA。我们解释了原先与 cMERA 的对应为何仍可在态层面成立，并讨论了在全息几何研究中区分“态匹配”与“映射匹配”的物理意义。",
+        "one_liner": "通过自由无质量标量场的显式分析，论证优化路径积分实现的尺度间线性映射更对应欧几里得 MERA，而非普通 MERA/cMERA，并强调区分态匹配与映射匹配对全息几何研究的重要性。",
+        "keywords": [
+          "路径积分优化",
+          "MERA",
+          "cMERA",
+          "EMERA",
+          "全息张量网络",
+          "AdS/CFT",
+          "量子场论"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "属于全息张量网络与 AdS/CFT 基础概念研究，与理论全息相关；但不直接落在用户列出的全息超流超导、畴壁/孤子、multi-trace、相变气泡成核、QNM、探针膜或经典引力等重点支线上。",
+        "focus_tags": []
+      }
+    },
+    "2612.25486v1": {
+      "arxiv_id": "2612.25486",
+      "version": 1,
+      "title": "Unbounded superradiance in string-inspired black holes",
+      "abstract": "We investigate superradiant scattering around static, spherically symmetric black holes in Einstein-Gauss-Bonnet gravity coupled to Born-Infeld electrodynamics in four and higher dimensions. We use black hole perturbation theory in the test-field approximation for a charged, massive Klein-Gordon field. The low-momentum behaviour of the absorption cross section is shown to depend qualitatively on spacetime dimension. In four dimensions, Born-Infeld electrodynamics modifies the horizon potential and extremal charge, opening a near-extremal region of unbounded superradiance that is absent for Reissner-Nordstr\\\"om black holes. In five dimensions, the inverse-square asymptotic potential produces parameter-dependent power laws, while Gauss-Bonnet and Born-Infeld corrections enlarge the region compatible with unbounded superradiance. In six and higher dimensions, the $\\ell=0$ contribution generically dominates and diverges as the inverse momentum.",
+      "authors": [
+        "Oskar Borgvall Gonz\\'alez",
+        "Filipe Moura"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:36:35.945137+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25486v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25486v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.96,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "黑洞/量子引力/信息"
+        ],
+        "title_zh": "弦启发的黑洞中的无界超辐射",
+        "abstract_zh": "本文研究四维及更高维 Einstein-Gauss-Bonnet 引力耦合 Born-Infeld 电动力学中静态球对称黑洞周围的超辐射散射。作者在试验场近似下，用黑洞微扰论分析带电、有质量 Klein-Gordon 场，并指出吸收截面的低动量行为定性依赖于时空维数：四维中 Born-Infeld 电动力学改变视界势和极端电荷，打开 Reinhardt-Nordström 黑洞所没有的近极端无界超辐射区；五维中反平方渐近势导致参数依赖的幂律，且 Gauss-Bonnet 与 Born-Infeld 修正扩大与无界超辐射相容的区域；六维及以上时 ℓ=0 贡献通常占主导并随动量倒数发散。",
+        "one_liner": "在 Einstein-Gauss-Bonnet-Born-Infeld 黑洞中，低动量超辐射吸收截面随维数呈现不同定性行为，并在特定维数和近极端区域出现无界超辐射。",
+        "keywords": [
+          "超辐射",
+          "Born-Infeld 电动力学",
+          "Einstein-Gauss-Bonnet 引力",
+          "黑洞微扰论",
+          "吸收截面",
+          "低动量散射",
+          "高维黑洞"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "该文属于经典黑洞微扰、超辐射与修正引力研究，直接契合“经典引力/广义相对论”支线；但不涉及 AdS/CFT 全息字典或全息凝聚态等核心全息主题。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.25571v1": {
+      "arxiv_id": "2612.25571",
+      "version": 1,
+      "title": "A One-Loop Sum Rule for Holographic Energy Flux",
+      "abstract": "In a three-dimensional conformal field theory dual to classical Einstein gravity, a polarized stress tensor radiates equally in all directions. At one loop the graviton enhances the flux along the principal axes of the polarization. We compute this departure from isotropy using the free energy of a squashed three-sphere. The parity-even anisotropy obeys a simple sum rule. For each minimally coupled massive field of spin up to two, we evaluate a single scalar function at the conformal dimension shifted by each spin projection and sum the results. A positive integral representation shows why bosons raise the anisotropy coefficient and fermions lower it. For massless gauge fields, removing the longitudinal modes leaves only the scalar terms at dimensions one and two. The photon and graviton therefore contribute equally. We check the graviton and gravitino results by evaluating their determinants directly and show how a change of boundary condition in anti--de Sitter space can reverse the anisotropy.",
+      "authors": [
+        "Houssam Ennoura"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.945579+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25571v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25571v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.93,
+        "primary_topic": "AdS/CFT 基础与字典",
+        "secondary_topics": [],
+        "title_zh": "全息能量流的一圈求和规则",
+        "abstract_zh": "本文研究对偶于经典 Einstein 引力的三维共形场论中，极化应力张量能量辐射的各向异性。经典情形下辐射各向同性；在一圈阶，引力子会增强沿极化主轴方向的能量流。作者利用压扁三维球面的自由能计算这种各向异性偏离，发现宇称偶的各向异性满足一个简单求和规则：对每个自旋不超过二的极小耦合有质量场，在共形维数按各自旋投影平移后评估同一个标量函数并求和。正定的积分表示说明了为何玻色子提高各向异性系数而费米子降低它。对无质量规范场，去掉纵向模式后只留下维数为一和二的标量项，因此光子与引力子贡献相同。作者还通过直接计算引力子和引力微子的行列式进行检验，并展示在反 de Sitter 空间中改变边界条件可以反转各向异性。",
+        "one_liner": "该文利用压扁三维球面自由能，为一圈全息能量流各向异性建立求和规则，并分析不同自旋场及 AdS 边界条件的影响。",
+        "keywords": [
+          "AdS/CFT",
+          "全息能量流",
+          "一圈求和规则",
+          "压扁三维球面",
+          "各向异性",
+          "应力张量",
+          "边界条件"
+        ],
+        "importance": "normal",
+        "relevance": "low",
+        "relevance_reason": "属于 AdS/CFT 一圈能量流与边界条件研究，但不直接对应所列全息超导、探针膜、QNM、相变气泡成核等具体重点支线。",
+        "focus_tags": []
+      }
+    },
+    "2612.25680v1": {
+      "arxiv_id": "2612.25680",
+      "version": 1,
+      "title": "Bilinear Ernst equations: Projective structure and Pfaffian solutions",
+      "abstract": "We prove that the Pfaffian solutions obtained in arXiv:2610.27420 satisfy all four bilinear Ernst equations for arbitrary $n$. The proof is based on an exact generating formula for Hirota derivatives of arbitrary order, derived using the Grassmann representation of these solutions. We also establish a local correspondence between projective Ernst fields satisfying a differential compatibility condition and their bilinear lifts.",
+      "authors": [
+        "Arsen R. Melikyan",
+        "Aleksandr Pinzul"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc",
+        "math-ph",
+        "math.MP",
+        "nlin.SI"
+      ],
+      "updated": "2026-12-17T05:36:35.945637+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25680v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25680v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.96,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "双线性 Ernst 方程：射影结构与 Pfaffian 解",
+        "abstract_zh": "我们证明，arXiv:2610.27420 中得到的 Pfaffian 解对任意 n 满足全部四个双线性 Ernst 方程。该证明基于利用这些解的 Grassmann 表示导出的任意阶 Hirota 导数的精确生成公式。我们还建立了满足一个微分相容条件的射影 Ernst 场与其双线性提升之间的局部对应。",
+        "one_liner": "证明 Pfaffian 解满足任意 n 的全部四个双线性 Ernst 方程，并给出射影 Ernst 场与双线性提升的局部对应。",
+        "keywords": [
+          "Ernst 方程",
+          "Pfaffian 解",
+          "Hirota 导数",
+          "Grassmann 表示",
+          "可积系统",
+          "精确解",
+          "广义相对论"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典引力/广义相对论中的 Ernst 方程与精确解/可积结构研究，符合用户“经典引力/广义相对论”支线，但不涉及全息对偶或量子引力。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26000v1": {
+      "arxiv_id": "2612.26000",
+      "version": 1,
+      "title": "Wormholes and Large N Averaging of SYK",
+      "abstract": "We investigate whether averaging over the number of fermions $N$, rather than over random couplings, can reproduce wormhole-like contributions in the Sachdev-Ye-Kitaev (SYK) model. Building on the partially disorder-averaged SYK model, whose effective action admits both wormhole and half-wormhole saddles, we study how these contributions are modified by Gaussian averaging over $N$ while keeping the microscopic couplings fixed. To follow the individual saddle contributions explicitly, we use the zero-dimensional SYK model. In the fixed-coupling limit, the half-wormhole sector reproduces factorization at each fixed $N$, yet contributes to the connected two-boundary amplitude when the two boundaries are averaged over a common $N$. It is in this sense that the half-wormhole sector acquires a wormhole-like character. We then examine the spectral consequences of averaging over $N$ in the ordinary time-independent SYK model. Although the spectral form factor at fixed $N$ and fixed couplings exhibits erratic oscillations, averaging over a family of theories with different $N$ reveals a smoother dip-ramp-plateau structure. We also examine the dependence of this behavior on the choice of time normalization, comparing the alignment of dip and Heisenberg times. Our results suggest that averaging over $N$ can suppress microscopic spectral fluctuations and reveal wormhole-like features without performing a conventional disorder average over the couplings.",
+      "authors": [
+        "Kanato Goto",
+        "Kenta Suzuki",
+        "Tomonori Ugajin"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.945687+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.26000v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26000v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.88,
+        "primary_topic": "JT/SYK/AdS2/矩阵模型",
+        "secondary_topics": [
+          "黑洞/量子引力/信息"
+        ],
+        "title_zh": "虫洞与SYK模型中对大N的平均",
+        "abstract_zh": "本文研究在Sachdev-Ye-Kitaev（SYK）模型中，对费米子数N进行平均而非对随机耦合进行平均，是否能够重现类虫洞贡献。基于部分无序平均的SYK模型——其有效作用量同时允许虫洞鞍点和半虫洞鞍点——作者在保持微观耦合固定的情况下，考察对N进行高斯平均如何修改这些贡献。为了显式追踪各个鞍点的贡献，本文使用零维SYK模型。在固定耦合极限下，半虫洞扇区在每个固定N下重现因子化，但当两个边界对共同的N进行平均时，它会对连通双边界振幅产生贡献；正是在这个意义上，半虫洞扇区获得了类虫洞特征。随后，本文考察在普通时间无关SYK模型中对N进行平均的谱学后果。尽管固定N和固定耦合下的谱形状因子表现出不规则振荡，对不同N的一族理论进行平均后，会出现更平滑的dip-ramp-plateau结构。作者还考察了这种行为对时间归一化选择的依赖，并比较dip时间与Heisenberg时间的对齐。结果表明，对N进行平均可以在不进行传统耦合无序平均的情况下抑制微观谱涨落并揭示类虫洞特征。",
+        "one_liner": "研究表明，对SYK模型中费米子数N进行平均可使半虫洞鞍点在连通双边界振幅中呈现类虫洞贡献，并平滑谱形状因子的dip-ramp-plateau结构。",
+        "keywords": [
+          "SYK模型",
+          "虫洞",
+          "半虫洞",
+          "大N平均",
+          "谱形状因子",
+          "无序平均",
+          "零维SYK"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文直接讨论SYK模型中的虫洞/半虫洞鞍点、大N平均与谱形状因子，属于JT/SYK/AdS2及量子引力信息方向的核心理论问题。",
+        "focus_tags": []
+      }
+    },
+    "2612.26176v1": {
+      "arxiv_id": "2612.26176",
+      "version": 1,
+      "title": "Some Aspects of Matrix Theory via Positivity Bootstrap",
+      "abstract": "We apply and extend the positivity bootstrap framework of Lin and Zheng (arXiv:2410.14647) to static and dynamical observables in the Banks-Fischler-Shenker-Susskind (BFSS) matrix model. At large $N$ we obtain ground-state bounds, as well as thermal-energy and real-time correlator intervals in the ungauged model. At finite $N$ we retain independent multi-trace moments and implement a full color--rotation component decomposition. Specifically, for $SU(3)$ model, we are able to get an island for ground state wavefunction radius. For the $SU(2)$ threshold bound state we derive an analytic bound on membrane dipole fluctuations. Combining algebraic identities with published moment bounds, we constrain the mean excitation energy of the complete three-form current. We also show its dissociation into two D0-branes dominates the excitation probability of a weak Gaussian null-flux pulse in the long-pulse limit.",
+      "authors": [
+        "Shu Luo"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.945874+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.26176v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26176v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.9,
+        "primary_topic": "JT/SYK/AdS2/矩阵模型",
+        "secondary_topics": [
+          "黑洞/量子引力/信息"
+        ],
+        "title_zh": "通过正性 Bootstrap 研究矩阵理论的若干方面",
+        "abstract_zh": "我们将 Lin 与 Zheng (arXiv:2410.14647) 的正性 bootstrap 框架应用并推广到 Banks-Fischler-Shenker-Susskind (BFSS) 矩阵模型的静态与动力学观测量。在大 N 下，我们得到未规范化模型的基态界，以及热能量和实时关联函数的区间。在有限 N 下，我们保留独立的多迹矩，并实施完整的颜色—旋转分量分解。具体而言，对于 SU(3) 模型，我们得到基态波函数半径的岛；对于 SU(2) 阈值束缚态，我们推导出膜偶极涨落的解析界。结合代数恒等式与已发表的矩界，我们约束完整三形式流的平均激发能量。我们还表明，在长脉冲极限下，其解离为两个 D0 膜主导了弱高斯零通量脉冲的激发概率。",
+        "one_liner": "利用正性 bootstrap 研究 BFSS 矩阵模型的基态、热力学与实时关联，在有限 N 下用多迹矩约束 SU(3)/SU(2) 观测量及三形式流激发。",
+        "keywords": [
+          "正性 bootstrap",
+          "BFSS 矩阵模型",
+          "矩阵理论",
+          "多迹矩",
+          "D0 膜",
+          "SU(3)",
+          "SU(2)",
+          "阈值束缚态",
+          "三形式流",
+          "实时关联函数"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "摘要明确提到在有限 N 下保留独立的多迹矩（multi-trace moments），与用户重点标签 'multi-trace' 直接相关；论文属于矩阵模型/量子引力范畴，但不涉及经典引力或全息凝聚态、超流超导等具体支线。",
+        "focus_tags": [
+          "multi-trace"
+        ]
+      }
+    },
+    "2612.26374v1": {
+      "arxiv_id": "2612.26374",
+      "version": 1,
+      "title": "Krylov complexity in hairy AdS soliton: A possible probe to soliton/black brane transition",
+      "abstract": "We investigate the temporal growth of Krylov complexity of the thermal spectral measures associated to the dual boundary theory of a 5D analytical AdS soliton solution of Einstein-Dilaton gravity action. The chosen solitonic background assumes a scalar hair due to a nontrivial dilatonic potential present in the gravity action. We implement the usual Lanczos algorithm on the thermally symmetric discrete spectral measures of the chosen soliton geometry and obtain oscillatory bounded growth of Krylov complexity with time. Further, we derive the Krylov complexity growth of the continuous spectral density for the cousin black brane saddle in our theory. Finally, we suggest some possibility of attaining the saddle exchange from soliton to black brane by using Krylov complexity in the same parametric space.",
+      "authors": [
+        "Adrita Chakraborty",
+        "Balbeer Singh",
+        "Sanjay Pant",
+        "Aritra Banerjee"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph",
+        "quant-ph"
+      ],
+      "updated": "2026-12-17T05:36:35.945918+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.26374v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26374v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.9,
+        "primary_topic": "纠缠/复杂度/量子信息",
+        "secondary_topics": [
+          "非均匀态/孤子/涡旋/畴壁",
+          "相变/气泡成核/引力热力学"
+        ],
+        "title_zh": "带毛 AdS soliton 中的 Krylov 复杂度：探测 soliton/黑膜转变的一种可能途径",
+        "abstract_zh": "本文研究 5 维 Einstein-Dilaton 引力作用量中解析 AdS soliton 解的对偶边界理论热谱测度所对应的 Krylov 复杂度随时间的增长。所选 soliton 背景因引力作用量中存在非平凡伸缩子势而带有标量毛。作者对所选 soliton 几何的热对称离散谱测度实施通常的 Lanczos 算法，得到随时间有界振荡增长的 Krylov 复杂度。进一步，作者推导了理论中对应黑膜鞍点的连续谱密度的 Krylov 复杂度增长。最后，文章提出在同一参数空间内利用 Krylov 复杂度实现从 soliton 到黑膜鞍点交换的可能性。",
+        "one_liner": "利用 Krylov 复杂度研究带标量毛的 AdS soliton 及其对应黑膜鞍点，并探讨其作为 soliton/黑膜转变探针的可能性。",
+        "keywords": [
+          "Krylov complexity",
+          "AdS soliton",
+          "black brane",
+          "Einstein-Dilaton gravity",
+          "Lanczos algorithm",
+          "holography",
+          "saddle exchange"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "该文属于全息 AdS soliton/黑膜与量子复杂度交叉研究，涉及用户关注的孤子/非均匀态支线；但未直接涉及全息超流超导、p波多分量、multi-trace、D3-D7/D3-D5 或冷原子等具体重点支线，因此相关性中等。",
+        "focus_tags": [
+          "畴壁/孤子/涡旋/非均匀"
+        ]
+      }
+    },
+    "2612.26378v1": {
+      "arxiv_id": "2612.26378",
+      "version": 1,
+      "title": "Probing hairy black hole-soliton transitions via Krylov Complexity",
+      "abstract": "Krylov space operator growth can distinguish discrete thermal measures from continuous ones, leading to sensitivity towards confinement at large $N$. In this work, we test this in a family of Einstein--scalar theories admitting exact hairy black branes and hairy AdS solitons, which exchange dominance at $\\beta=L_\\theta$ for every value of the hair coupling. We specialise to the transverse stress-tensor component at zero momentum as our probe operator, whose bulk dual decouples exactly from the scalar hair. On the black brane, the associated Lanczos coefficients grow as $\\pi n/\\beta$ and the complexity grows at the rate $2\\pi/\\beta$, while on the soliton the tensor glueball modes produce alternating Lanczos coefficients and a complexity that remains bounded over the resolved times. We further show that the size of the resulting jump between the two saddles grows with the glueball spacing, and hence as the geometry becomes balder.",
+      "authors": [
+        "Aritra Banerjee",
+        "Adrita Chakraborty",
+        "Sanjay Pant",
+        "Balbeer Singh"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph",
+        "quant-ph"
+      ],
+      "updated": "2026-12-17T05:36:35.945963+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.26378v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26378v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.9,
+        "primary_topic": "纠缠/复杂度/量子信息",
+        "secondary_topics": [
+          "相变/气泡成核/引力热力学",
+          "非均匀态/孤子/涡旋/畴壁",
+          "AdS/CFT 基础与字典"
+        ],
+        "title_zh": "通过Krylov复杂度探测带毛黑洞-孤子转变",
+        "abstract_zh": "Krylov空间中的算符增长可以区分离散热测度与连续热测度，从而对大N共形场论中的禁闭具有敏感性。本文在一类允许精确带毛黑洞膜和带毛AdS孤子的Einstein-标量理论中检验这一点；对任意毛发耦合，两者在β=Lθ处交换主导地位。我们选取零动量横向应力张量分量作为探测算符，其体对偶与标量毛发精确退耦。在黑洞膜上，相应Lanczos系数按πn/β增长，复杂度以2π/β的速率增长；而在孤子上，张量胶球模导致Lanczos系数交替，复杂度在所分辨的时间内保持有界。进一步表明，两个鞍点之间由此产生的跳变大小随胶球间距增大，也即随几何变得更“秃”而增大。",
+        "one_liner": "用零动量横向应力张量算符的Krylov复杂度区分带毛AdS黑洞膜与孤子两个全息热力学相，并显示孤子相中复杂度因张量胶球模而保持有界、两相跳变随胶球间距增大。",
+        "keywords": [
+          "Krylov复杂度",
+          "带毛黑洞膜",
+          "AdS孤子",
+          "Einstein-标量理论",
+          "张量胶球模",
+          "Lanczos系数"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文主要属于全息量子信息与Krylov复杂度方向，但核心背景涉及带毛黑洞膜与AdS孤子的相变及孤子模，因此与用户关注的孤子/非均匀和相变支线有中等关联；不直接涉及全息超流超导、p波、multi-trace或D-brane探针。",
+        "focus_tags": [
+          "畴壁/孤子/涡旋/非均匀",
+          "相变与气泡成核"
+        ]
+      }
+    },
+    "2612.26583v1": {
+      "arxiv_id": "2612.26583",
+      "version": 1,
+      "title": "Spin Matrix theory in SU$(1,1)$ subsectors and the chiral algebra",
+      "abstract": "We investigate the relation between Spin Matrix theory (SMT) and the chiral algebra of $\\mathcal{N}=4$ super Yang-Mills theory in the PSU$(1,1|2)$ subsector. We construct an explicit realisation of the Virasoro algebra in terms of the elementary matrix oscillators of SMT, extending its global SU$(1,1)$ symmetry to an infinite dimensional algebra with central charge $c=-3(N^2-1)$. Although the full Virasoro algebra is not a symmetry of the interacting Hamiltonian, we show that all single Virasoro descendants of the vacuum are protected. We further analyse the four letter singlet sector at level $4$ and obtain four independent ground states at finite $N$ for $N\\ge 4$. Their structure can be understood in terms of descendants of a protected Virasoro primary and quasiprimary composites. In particular, we demonstrate how a planar state selected by the Virasoro algebra can be completed into an exact ground state through a single trace correction of order $1/N$. This correction is independently reproduced using representation theoretic methods in the operator picture. Our results suggest that the Virasoro algebra can serve as a toolkit for constructing subset of the protected spectrum of SMT.",
+      "authors": [
+        "Siyi Chen",
+        "Yang Lei",
+        "Qi Wang"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.946008+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.26583v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26583v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.86,
+        "primary_topic": "AdS/CFT 基础与字典",
+        "secondary_topics": [
+          "高自旋/非相对论/hyperscaling"
+        ],
+        "title_zh": "SU(1,1)子扇区中的自旋矩阵理论与手征代数",
+        "abstract_zh": "我们研究自旋矩阵理论（SMT）与 N=4 超杨-米尔斯理论在 PSU(1,1|2) 子扇区中的手征代数之间的关系。我们用 SMT 的基本矩阵振子构造了 Virasoro 代数的显式实现，将其全局 SU(1,1) 对称性扩展为中心荷 c=-3(N^2-1) 的无限维代数。虽然完整的 Virasoro 代数不是相互作用哈密顿量的对称性，但我们证明真空的所有单个 Virasoro 后代都受到保护。我们进一步分析了能级 4 的四字母单态扇区，并在有限 N 且 N≥4 时得到四个独立的基态。其结构可以用受保护的 Virasoro 初级态的后代和准初级复合态来理解。特别地，我们展示了如何通过阶为 1/N 的单迹修正，将由 Virasoro 代数选出的平面态补全为精确基态。这一修正通过算符图像中的表示论方法被独立重现。我们的结果表明，Virasoro 代数可以作为构造 SMT 部分受保护谱的工具。",
+        "one_liner": "在N=4 SYM的PSU(1,1|2)子扇区中，用SMT矩阵振子实现Virasoro代数并研究受保护谱与有限N基态修正。",
+        "keywords": [
+          "自旋矩阵理论",
+          "N=4 超杨-米尔斯",
+          "手征代数",
+          "Virasoro 代数",
+          "PSU(1,1|2) 子扇区",
+          "受保护谱",
+          "有限 N 基态",
+          "1/N 修正"
+        ],
+        "importance": "normal",
+        "relevance": "low",
+        "relevance_reason": "属于 AdS/CFT/N=4 SYM 手征代数与自旋矩阵理论方向，但不直接涉及用户重点的全息超导、p波与多分量序参量、畴壁/孤子/涡旋、multi-trace、相变与气泡成核、QNM、冷原子、D3-D7/D3-D5 探针膜或经典引力。",
+        "focus_tags": []
+      }
+    },
+    "2612.26725v1": {
+      "arxiv_id": "2612.26725",
+      "version": 1,
+      "title": "The phase diagram of the Witten black-D$_4$ holographic confining gauge theory, at finite constant curvature",
+      "abstract": "The holographic confining gauge theory in Witten's black D$_4$-brane model forms the stepping stone for the most successful top-down holographic proxy for QCD, the WSS model. The phase diagram of this theory, when the four-dimensional manifold on which it lives is a positive or negative constant-curvature manifold, is analyzed in detail. All relevant solutions are found in a conifold ansatz, and their free energies are compared. The phase diagram is then constructed. There are several first-order phase transitions in the case of positive curvature, but none when the curvature is negative. Exotic solutions are found whose boundary is $AdS_3\\times AdS_4$. The results are compared to similar results from bottom-up models of Einstein-dilaton gravity in five dimensions.",
+      "authors": [
+        "Ahmad Ghodsi",
+        "Elias Kiritsis",
+        "Francesco Nitti"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph"
+      ],
+      "updated": "2026-12-17T05:36:35.946134+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.26725v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26725v1",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.9,
+        "primary_topic": "相变/气泡成核/引力热力学",
+        "secondary_topics": [
+          "全息 QCD/核物理"
+        ],
+        "title_zh": "有限常曲率下 Witten 黑 D4 全息禁闭规范理论的相图",
+        "abstract_zh": "Witten 黑 D4 膜模型中的全息禁闭规范理论是构建最成功的 QCD 自上而下全息代理——WSS 模型的基础。本文详细分析了当该理论所处的四维流形为正或负常曲率流形时的相图。作者在 conifold ansatz 中找到了所有相关解，并比较其自由能，进而构建相图。结果表明，正曲率情形存在若干一级相变，而负曲率情形没有一级相变；同时发现了边界为 AdS3×AdS4 的奇异解。文章还将结果与五维 Einstein-dilaton 引力的自下而上模型的类似结果进行了比较。",
+        "one_liner": "本文构建了有限常曲率下 Witten 黑 D4 全息禁闭规范理论的相图，发现正曲率下存在多个一级相变而负曲率下没有，并给出边界为 AdS3×AdS4 的奇异解。",
+        "keywords": [
+          "Witten 黑 D4 膜模型",
+          "全息禁闭规范理论",
+          "WSS 模型",
+          "常曲率",
+          "相图",
+          "一级相变",
+          "Einstein-dilaton 引力",
+          "AdS3×AdS4"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "与“相变与气泡成核”重点支线相关，涉及全息禁闭规范理论的相图和一级相变；但重点是曲率效应与自上而下 D4 模型，不是气泡成核、冷原子或探针膜驱动等方向。",
+        "focus_tags": [
+          "相变与气泡成核"
+        ]
+      }
+    },
+    "2612.25284v1": {
+      "arxiv_id": "2612.25284",
+      "version": 1,
+      "title": "Charged and spinning test particles, twin-peak QPOs, and photon rings around a Kalb--Ramond--ModMax black hole with perfect-fluid dark matter",
+      "abstract": "We calculate circular orbits and epicyclic frequencies of charged and spinning test particles around a static ModMax black hole in Lorentz-violating Kalb-Ramond gravity with a logarithmic anisotropic matter source, and we confront the exterior with X-ray timing and horizon-scale imaging. Masses are calibrated by the Keplerian mass $M_K=(1-\\alpha)M$ that dynamical measurements determine. At linear order in the particle spin, the Tulczyjew-Dixon condition couples the momentum-velocity difference to the Lorentz force; this electric term drops out of the coordinate-time radial frequency but survives in the azimuthal rate. A positive logarithmic coefficient violates the null energy condition and produces an outer stability boundary, whereas a negative one satisfies all standard energy conditions. In units of $M_K$, the pure Kalb-Ramond exterior keeps the Schwarzschild ISCO and shadow radius, so $\\alpha$ acts only through the solid-angle factor $1/(1-\\alpha)$ and through the charge and matter terms. A joint Bayesian analysis of the 3:2 twin-peak QPOs of GRO J1655-40, XTE J1550-564, and GRS 1915+105 in a rotating Newman-Janis extension gives no upper bound on $\\alpha$; with the measured spins as priors, it prefers $\\alpha>0.34$ at 97.5% probability. We interpret this as a tension with the S2 bound $\\alpha\\leq0.061$, not as a detection: the preference weakens to $\\alpha>0.09$ when the Kerr-based spin priors are broadened. Event Horizon Telescope shadow sizes exclude only near-extremal effective charges at $1\\sigma$. Ray-traced thin-disk images show that the lensing and photon rings break the shadow-size degeneracy in $\\alpha$: their widths scale with the Lyapunov exponent $\\gamma=\\pi/\\sqrt{1-\\alpha}$, a direct target for photon-ring interferometry.",
+      "authors": [
+        "F. M. Belchior",
+        "F. C. E. Lima",
+        "Edilberto O. Silva"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.946702+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25284v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25284v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.92,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "带完美流体暗物质的 Kalb–Ramond–ModMax 黑洞周围的带电与自旋测试粒子、双峰 QPO 和光子环",
+        "abstract_zh": "本文计算静态 ModMax 黑洞在洛伦兹破缺 Kalb–Ramond 引力中、带对数各向异性物质源时，带电和自旋测试粒子的圆轨道与周转频率，并用 X 射线计时和视界尺度成像检验其外部时空。质量由动力学测量确定的 Kepler 质量 M_K=(1-α)M 校准。在线性自旋阶，Tulczyjew–Dixon 条件把动量–速度差与洛伦兹力耦合；该电学项从坐标时间径向频率中消失，但仍保留在方位角频率中。正的对数系数违反零能条件并产生外稳定边界，负系数满足所有标准能量条件。以 M_K 为单位，纯 Kalb–Ramond 外部时空保持 Schwarzschild 的 ISCO 和阴影半径，因此 α 仅通过立体角因子 1/(1-α) 以及电荷和物质项起作用。对 GRO J1655-40、XTE J1550-564 和 GRS 1915+105 的 3:2 双峰 QPO 在旋转 Newman–Janis 延拓中进行联合贝叶斯分析，未给出 α 的上限；采用测量自旋作为先验时，以 97.5% 概率偏好 α>0.34。作者将其解释为与 S2 界限 α≤0.061 的张力，而非探测；当基于 Kerr 的自旋先验被放宽时，该偏好减弱为 α>0.09。事件视界望远镜阴影尺寸仅在 1σ 排除近极端有效电荷。射线追踪薄盘图像表明，透镜效应和光子环打破阴影尺寸对 α 的简并：其宽度按 Lyapunov 指数 γ=π/√(1-α) 缩放，是光子环干涉测量的直接目标。",
+        "one_liner": "研究带暗物质源的 Kalb–Ramond–ModMax 黑洞中测试粒子轨道、双峰 QPO 和光子环，用 X 射线计时与成像约束修改引力参数。",
+        "keywords": [
+          "Kalb–Ramond 引力",
+          "ModMax 黑洞",
+          "测试粒子轨道",
+          "双峰 QPO",
+          "光子环",
+          "阴影",
+          "暗物质",
+          "修改引力"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文属于经典引力/广义相对论支线，研究修改引力黑洞的测试粒子轨道、QPO 和光子环成像，不涉及全息对偶。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.25614v1": {
+      "arxiv_id": "2612.25614",
+      "version": 1,
+      "title": "The Hidden Electrodynamics of Black Holes: Thermodynamic Reconstruction and Causal Rigidity",
+      "abstract": "To what extent does the thermodynamics of a black hole determine the field theory that sustains it? For static, spherically symmetric dyonic black holes in four-dimensional Einstein gravity coupled to regular two-invariant nonlinear electrodynamics, we show that independent first- and second-order charge derivatives of the Hawking temperature, at fixed horizon area, pressure, and matter couplings, determine the electromagnetic principal symbol on nonzero aligned backgrounds. For $\\mathcal{L}_S>0$, a symmetric matrix pencil provides a necessary and sufficient criterion for nondegenerate causal propagation, while restriction to a single charge ray and its full first-order response leaves one normal constitutive curvature undetermined. At ordinary positive-temperature isothermal critical points, causality yields the sharp bound $0<\\pi r_c T_c\\leq 1/3$, whose saturation permits an arbitrarily small positive transverse speed of the complementary polarization. On open convex invariant domains, an affine upper bound along a complete line forces a regular causal Lagrangian with $\\mathcal{L}_S>0$ to be affine. Finite field intervals, however, retain sufficient constitutive freedom to support distinct optical structures on the same equal-charge Reissner--Nordstr\\\"om--anti-de Sitter geometry. We establish conditions for optical uniqueness and stable trapping, together with sharp propagation and capture bounds. With the geometry and charge calibration fixed, exact boundary return times recover the normal curvature on the accessible monotone branch. Nevertheless, infinite-dimensional families of smooth causal theories remain indistinguishable through boundary ray measurements despite differing outside the event horizon. Real analyticity restores curvature uniqueness throughout the common connected field interval, but leaves higher normal constitutive derivatives undetermined.",
+      "authors": [
+        "Ariel Guzm\\'an"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.946835+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25614v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25614v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.9,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "黑洞/量子引力/信息",
+          "相变/气泡成核/引力热力学"
+        ],
+        "title_zh": "黑洞隐藏的电动力学：热力学重构与因果刚性",
+        "abstract_zh": "本文研究静态球对称双荷黑洞在四维 Einstein 引力耦合正则双不变量非线性电动力学中的热力学与因果结构。结果表明，在固定视界面积、压强和物质耦合时，Hawking 温度对电荷的一阶与二阶导数可确定非零对齐背景上的电磁主符号；当 L_S>0 时，对称矩阵束给出非退化因果传播的充要判据。仅限制在单一电荷射线及其一阶响应会留下一个法向本构曲率未定。普通正温度等温临界点处的因果性给出 0<π r_c T_c≤1/3 的尖锐界，饱和时互补极化的横向速度可为任意小的正值。在开放凸不变量域上，沿完整直线的仿射上界迫使满足 L_S>0 的正则因果拉氏量为仿射。有限场区间仍保留足够本构自由度，使同一等电荷 Reissner–Nordström–AdS 几何可支持不同光学结构。文中还给出光学唯一性与稳定俘获条件及尖锐传播/俘获界；固定几何与电荷标定后，精确边界返回时间可在可达单调支上恢复法向曲率，但仍存在无限维光滑因果理论族在边界射线测量中不可区分，尽管它们在视界外不同。实解析性可在共同连通场区间恢复曲率唯一性，但高阶法向本构导数仍不确定。",
+        "one_liner": "研究双荷黑洞热力学导数如何重构非线性电动力学本构并施加因果性、光学唯一性与边界可观测性限制。",
+        "keywords": [
+          "非线性电动力学",
+          "双荷黑洞",
+          "黑洞热力学",
+          "因果性",
+          "主符号",
+          "Reissner-Nordström-AdS",
+          "光学唯一性",
+          "边界返回时间"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典引力与黑洞热力学/非线性电动力学研究，直接涉及用户重点的经典引力支线；未涉及 AdS/CFT 字典或全息强关联等理论全息内容。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.25644v1": {
+      "arxiv_id": "2612.25644",
+      "version": 1,
+      "title": "A precomputed spectral characteristic Green function for the scalar self-force in Schwarzschild spacetime",
+      "abstract": "We construct the spherical-harmonic modes of the retarded scalar Green function in Schwarzschild spacetime using an adaptive spectral-element method in the two null coordinates. We store the modes and their field-point derivatives so that we can integrate them along different worldlines of a point scalar charge. On bound geodesics, orbital symmetry allows us to obtain the dissipative self-force directly from these integrals. We advance several regularization schemes for computing the conservative part of the self-force. Once the Green function has been computed, evaluating the self-force at individual events is cheaper than the standard frequency-domain calculation on eccentric orbits with the advantage growing as eccentricity increases. For the self-force over a full orbit, the frequency-domain calculation remains cheaper through $e\\le 0.6$, with the observed trends suggesting comparable costs near $e=0.9$.",
+      "authors": [
+        "Joseph Balsells",
+        "Nils Deppe",
+        "Eanna Flanagan"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.946920+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.25644v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25644v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.99,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "Schwarzschild时空中标量自力的一种预计算谱特征格林函数",
+        "abstract_zh": "我们使用双零坐标下的自适应谱元法，构造Schwarzschild时空中延迟标量格林函数的球谐模式。我们存储这些模式及其场点导数，以便沿点标量电荷的不同世界线对它们进行积分。在束缚测地线上，轨道对称性使我们能够直接由这些积分得到耗散自力。我们推进了几种用于计算自力保守部分的正则化方案。一旦格林函数被计算出来，在单个事件处评估自力比标准频域计算更便宜（针对偏心轨道），并且随着偏心率增大，这一优势会增强。对于完整轨道上的自力，频域计算在 e≤0.6 时仍然更便宜；观察到的趋势表明，在 e=0.9 附近成本可能相当。",
+        "one_liner": "该文用自适应谱元法预计算Schwarzschild标量延迟格林函数的球谐模式，并据此沿轨道积分计算耗散与保守标量自力，比较其与频域方法的成本。",
+        "keywords": [
+          "标量自力",
+          "Schwarzschild时空",
+          "延迟格林函数",
+          "谱元法",
+          "耗散自力",
+          "保守自力",
+          "偏心轨道"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文直接研究Schwarzschild时空中的经典引力自力与格林函数计算，属于经典引力/广义相对论支线。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.27024v1": {
+      "arxiv_id": "2612.27024",
+      "version": 1,
+      "title": "What is NUT to Love? Tidal Deformations of Kerr-Taub-NUT Black Holes",
+      "abstract": "We study dynamical tidal perturbations of rotating black holes by solving the Teukolsky equation in a small-frequency expansion, extending the analytic Mano-Suzuki-Takasugi (MST) formalism to include NUT charges, for all values of spin-$s$ perturbations and harmonic numbers. We show that the presence of the NUT charge leads to qualitatively new behavior in the response function for certain perturbations. We discuss the ambiguities in the tidal response calculation in detail and extract the parts of the tidal response function which are inherently unambiguous. Our computations using the MST approach are complementary to existing approaches; we compare in detail our results with previous literature when available and in certain limits, such as (extremal) Kerr, Schwarzschild, and Taub-NUT.",
+      "authors": [
+        "Marina David",
+        "Daniel R. Mayerson",
+        "Miguel Prats Garrido"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.947639+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.27024v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27024v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.98,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "黑洞/量子引力/信息"
+        ],
+        "title_zh": "NUT 与爱何干？Kerr-Taub-NUT 黑洞的潮汐形变",
+        "abstract_zh": "本文通过在小频率展开下求解 Teukolsky 方程，研究旋转黑洞的动态潮汐扰动；将解析的 Mano-Suzuki-Takasugi (MST) 形式推广到含 NUT 荷的情形，覆盖所有自旋 s 的扰动与谐波数。研究表明，NUT 荷会使某些扰动的响应函数出现定性上的新行为。作者详细讨论了潮汐响应计算中的歧义，并提取响应函数中本质上无歧义的部分；该 MST 计算与已有方法互补，并在极值 Kerr、Schwarzschild 和 Taub-NUT 等极限下与已有文献进行了细致比较。",
+        "one_liner": "将 MST 小频率形式推广到 Kerr-Taub-NUT 黑洞，分析 NUT 荷对潮汐响应函数的新影响并讨论计算歧义。",
+        "keywords": [
+          "Kerr-Taub-NUT",
+          "Teukolsky 方程",
+          "MST 形式",
+          "潮汐扰动",
+          "tidal response",
+          "NUT charge",
+          "black hole perturbation"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典引力/广义相对论与黑洞微扰计算，直接匹配“经典引力/广义相对论”重点标签；但不涉及全息对偶或量子信息。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2410.23886v3": {
+      "arxiv_id": "2410.23886",
+      "version": 3,
+      "title": "Notes on the Factorisation of the Hilbert Space for Two-Sided Black Holes in Higher Dimensions",
+      "abstract": "In this paper, we investigate the Hilbert space factorisation problem of two-sided black holes in high dimensions. We demonstrate that the Hilbert space of two-sided black holes can be factorized into the tensor product of two one-sided bulk Hilbert spaces when the effect of non-perturbative replica wormholes is taken into account. We further interpret the one-sided bulk Hilbert space as the Hilbert space of a one-sided black hole. Therefore, since the Hilbert space of a two-sided black hole can be obtained from the tensor product of two single-sided black hole Hilbert spaces, we consider this as an embodiment of the ER=EPR conjecture, and we show when the entanglement between the two single-sided black holes is sufficiently strong, the (Lorentzian) geometry of a two-sided black hole will emerge.",
+      "authors": [
+        "Pan Li"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.947865+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2410.23886v3",
+      "pdf_url": "https://arxiv.org/pdf/2410.23886v3",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.78,
+        "primary_topic": "黑洞/量子引力/信息",
+        "secondary_topics": [
+          "纠缠/复杂度/量子信息",
+          "AdS/CFT 基础与字典"
+        ],
+        "title_zh": "高维双侧黑洞希尔伯特空间因子化的笔记",
+        "abstract_zh": "本文研究高维双侧黑洞的希尔伯特空间因子化问题。作者论证，当计入非微扰复制虫洞效应时，双侧黑洞的希尔伯特空间可以因子化为两个单侧体希尔伯特空间的张量积，并将单侧体希尔伯特空间解释为单侧黑洞的希尔伯特空间。因此，由于双侧黑洞的希尔伯特空间可由两个单侧黑洞希尔伯特空间的张量积得到，作者将其视为 ER=EPR 猜想的一种体现，并表明当两个单侧黑洞之间的纠缠足够强时，会出现双侧黑洞的（洛伦兹）几何。",
+        "one_liner": "该文论证高维双侧黑洞的希尔伯特空间在计入复制虫洞后可因子化为两个单侧体希尔伯特空间的张量积，并将其与 ER=EPR 及双侧黑洞几何的涌现联系起来。",
+        "keywords": [
+          "双侧黑洞",
+          "Hilbert空间因子化",
+          "复制虫洞",
+          "ER=EPR",
+          "量子引力"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文讨论双侧黑洞希尔伯特空间因子化、复制虫洞和 ER=EPR，属于黑洞量子引力与量子信息方向；但摘要未直接涉及用户列出的全息超流超导、探针膜、QNM、气泡成核等具体重点支线，因此相关性为中等。",
+        "focus_tags": []
+      }
+    },
+    "2509.25360v4": {
+      "arxiv_id": "2509.25360",
+      "version": 4,
+      "title": "An analytic approach for holographic entanglement entropy at (quantum) criticality",
+      "abstract": "We consider holographic entanglement entropy in AdS black hole backgrounds by using the limit of large number of dimensions. By dividing the geometry to two patches (with one patch covering the vicinity of the black hole horizon and another covering the other regions), we are able to obtain fully analytic expressions for the entropy when the entanglement region is a strip. We argue that apart from conformal field theories at finite temperature in high number of dimensions, our method works for nearly critical theories in 3+1 dimensions. In the case of extremal black holes, dual to quantum critical systems, the results take a particularly simple form. We also comment on the case of soliton geometries. Finally, we analyze entanglement entropy for wide strips, and propose a general formula for the first subleading term in the expansion of the entropy in (inverse) system size for generic entanglement regions.",
+      "authors": [
+        "Parul Jain",
+        "Matti J\\\"arvinen"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.947905+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2509.25360v4",
+      "pdf_url": "https://arxiv.org/pdf/2509.25360v4",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.86,
+        "primary_topic": "纠缠/复杂度/量子信息",
+        "secondary_topics": [
+          "黑洞/量子引力/信息",
+          "非均匀态/孤子/涡旋/畴壁"
+        ],
+        "title_zh": "临界（量子）全息纠缠熵的解析方法",
+        "abstract_zh": "本文利用大维数极限研究AdS黑洞背景中的全息纠缠熵。通过将几何划分为两个区域（一个覆盖黑洞视界附近，另一个覆盖其余区域），我们针对条状纠缠区域得到熵的完全解析表达式。我们认为除高维有限温度共形场论外，该方法也适用于3+1维近临界理论。对于对偶于量子临界系统的极端黑洞，结果形式尤其简单。我们还评论了孤子几何的情形。最后，我们分析宽条带的纠缠熵，并提出一般纠缠区域熵按（逆）系统尺寸展开时次领头项的一般公式。",
+        "one_liner": "利用大维数极限和双区域拼接，给出AdS黑洞背景下条状区域全息纠缠熵的解析表达式，并讨论量子临界、极端黑洞、孤子及宽条带次领头项。",
+        "keywords": [
+          "全息纠缠熵",
+          "大维数极限",
+          "AdS黑洞",
+          "量子临界性",
+          "极端黑洞",
+          "孤子几何",
+          "条带几何"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于全息纠缠熵与量子临界性研究，涉及AdS黑洞和临界系统，但与用户重点的全息超流超导、p波/多分量序参量或探针膜驱动等支线无直接重合；孤子几何仅作为附带评论出现。",
+        "focus_tags": [
+          "畴壁/孤子/涡旋/非均匀"
+        ]
+      }
+    },
+    "2602.06951v2": {
+      "arxiv_id": "2602.06951",
+      "version": 2,
+      "title": "Gravitational Raman Scattering: a Systematic Toolkit for Tidal Effects in General Relativity",
+      "abstract": "We present a framework for systematic computations of scattering amplitudes for gravitational Raman scattering, -- the inelastic scattering of massless fields off compact relativistic objects. We focus on the small-frequency (post-Minkowskian, PM) regime relevant for the study of tidal effects, which can be mapped onto gravitational wave observables during the inspiraling phase of a merger. We demonstrate that this setup is ideal for systematic studies of tidal effects, in a way that is free from coordinate, gauge, and field redefinition ambiguities. We use a combination of worldline effective field theory, the background field method, and advanced scattering amplitude techniques to derive phase shifts for scattering of spin-$0,1,2$ fields off generic compact objects at third PM order. We demonstrate that the inclusion of the recoil of the object is crucial for consistency of this calculation. Focusing on a particular case of black holes, we extract the leading static and dynamical Love numbers of the spin-0 field and the static Love number of the spin-1 field in four dimensions by matching our EFT amplitudes and calculations in General Relativity. We show, fully on-shell, that the leading static Love numbers vanish identically, while the dynamical Love numbers are not zero and run logarithmically. The latter resolves the ambiguities of previous off-shell matching calculations. We also extend our results to seven dimensions, where spin-2 Love numbers undergo a renormalization group running at 2PM, which we compute explicitly. In addition, we extract the leading static Love numbers of spin-0 and spin-1 fields in five dimensions, which also run.",
+      "authors": [
+        "Mikhail M. Ivanov",
+        "Yue-Zhou Li",
+        "Julio Parra-Martinez",
+        "Zihan Zhou"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.HE",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "updated": "2026-12-17T05:36:35.948030+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2602.06951v2",
+      "pdf_url": "https://arxiv.org/pdf/2602.06951v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.98,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "黑洞/量子引力/信息"
+        ],
+        "title_zh": "引力拉曼散射：广义相对论中潮汐效应的系统工具箱",
+        "abstract_zh": "本文提出一套系统计算引力拉曼散射——无质量场被紧致相对论性物体非弹性散射——散射振幅的框架。研究聚焦于后Minkowski（PM）小频率区域，该区域与潮汐效应及并合旋进阶段的引力波可观测量相关。作者结合世界线有效场论、背景场方法和散射振幅技术，推导自旋0、1、2场被一般紧致物体散射的三阶PM相移，并说明反冲项对计算一致性至关重要。对黑洞情形，通过在四维中匹配EFT振幅与广义相对论计算，提取自旋0场的主导静态和动态Love数以及自旋1场的静态Love数；全在壳结果表明主导静态Love数恒为零，而动态Love数非零且呈对数跑动，从而解决此前离壳匹配的歧义。作者还将结果推广到七维，显式计算自旋2 Love数在2PM的RG跑动，并提取五维中自旋0和1场主导静态Love数，它们同样跑动。",
+        "one_liner": "系统发展后Minkowski阶引力拉曼散射与世界线EFT工具箱，计算紧致天体潮汐Love数并解决离壳匹配歧义。",
+        "keywords": [
+          "gravitational Raman scattering",
+          "tidal effects",
+          "post-Minkowskian",
+          "Love numbers",
+          "worldline EFT",
+          "scattering amplitudes",
+          "black holes",
+          "general relativity"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文直接研究广义相对论中的潮汐效应、Love数与引力波可观测量的经典引力计算，属于经典引力/广义相对论重点支线；不涉及AdS/CFT全息。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2608.08292v3": {
+      "arxiv_id": "2608.08292",
+      "version": 3,
+      "title": "Complex CFTs: Holography and Interfaces",
+      "abstract": "We investigate complex conformal field theories and interfaces between such theories, using methods of holography and two dimensional CFT. We use holography to prove the Im-flip property of complex conjugate CFTs. We construct a complex Janus solution and calculate some holographic observables. Complex RG-flow interfaces are obtained numerically. On the CFT side, complex interfaces are constructed for free boson CFTs with and without background charge. Boundary states are constructed, and transmission and reflection coefficients are calculated in both cases.",
+      "authors": [
+        "Luis Camargo-Carlos",
+        "Michael Gutperle"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.948156+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2608.08292v3",
+      "pdf_url": "https://arxiv.org/pdf/2608.08292v3",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.92,
+        "primary_topic": "AdS/CFT 基础与字典",
+        "secondary_topics": [
+          "非均匀态/孤子/涡旋/畴壁"
+        ],
+        "title_zh": "复共形场论：全息与界面",
+        "abstract_zh": "本文利用全息方法和二维共形场论研究复共形场论及其之间的界面。作者用全息方法证明复共轭CFT的Im-flip性质，构造复Janus解并计算若干全息可观测量，数值获得复RG-flow界面。在CFT侧，对有无背景电荷的自由玻色子CFT构造复界面，建立边界态，并在两种情形下计算透射与反射系数。",
+        "one_liner": "用全息与二维CFT研究复共形场论、复Janus解及复RG-flow界面，并计算边界态和透反射系数。",
+        "keywords": [
+          "复共形场论",
+          "全息界面",
+          "Janus解",
+          "复RG流",
+          "自由玻色子CFT",
+          "边界态",
+          "透射与反射系数"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "属于全息AdS/CFT基础与界面构造，涉及非均匀/界面结构，但与用户列出的超流超导、探针膜、QNM等具体支线不完全重合。",
+        "focus_tags": [
+          "畴壁/孤子/涡旋/非均匀"
+        ]
+      }
+    },
+    "2608.14449v2": {
+      "arxiv_id": "2608.14449",
+      "version": 2,
+      "title": "The Phase Space of Gravity on Null Hypersurfaces",
+      "abstract": "We construct the bulk kinematical Poisson structure of general relativity on a caustic-free null segment, prior to imposing the Raychaudhuri and Damour constraints. We first show that shifts of the Ehresmann connection, also known as Carroll boosts, are pure gauge in gravity. This allows the Ehresmann connection to be fixed as a background structure and leads to the prime phase space of null gravitational data. The resulting phase space comprises of a spin-0 pair that includes the area and its conjugate, a spin-1 pair including the null direction and its conjugate, and the spin-2 sector encoded in the unimodular transverse metric. We then construct the brackets through a three-stage Dirac reduction implementing a normalization, horizontality, and shear constraints. We find that the spin-2 bracket is non-local and involves an antisymmetric Green kernel for a first-order transport operator along the null generators. The self-brackets of the spin-0 and spin-1 momenta involve, respectively, the vertical and horizontal derivatives of the transverse metric contracted with the spin-2 propagator. We finally provide an independent derivation of the brackets from the explicit realization of the Hamiltonian vector fields of the symplectic form. These results provide the classical canonical arena for studying the null constraint algebra, observables, and quantization.",
+      "authors": [
+        "Luca Ciambelli",
+        "Laurent Freidel",
+        "Robert G. Leigh"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:36:35.948203+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2608.14449v2",
+      "pdf_url": "https://arxiv.org/pdf/2608.14449v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.86,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "dS/天球/平直时空/BMS-Carroll",
+          "黑洞/量子引力/信息"
+        ],
+        "title_zh": "零超曲面上的引力相空间",
+        "abstract_zh": "本文在无焦散的零超曲面片段上，于施加 Raychaudhuri 与 Damour 约束之前，构建广义相对论的体运动学 Poisson 结构。作者首先证明 Ehresmann 联络的平移（即 Carroll 推动）在引力中是纯规范，从而可将 Ehresmann 联络固定为背景结构，得到零引力数据的素相空间。该相空间由包含面积及其共轭量的自旋-0 对、包含零方向及其共轭量的自旋-1 对，以及编码在幺模横向度规中的自旋-2 扇区组成。随后通过三阶段 Dirac 约化（归一化、水平性和剪切约束）构造括号，发现自旋-2 括号是非局域的，并涉及沿零生成元的一阶输运算符的反称 Green 核；自旋-0 与自旋-1 动量的自括号分别涉及横向度规的垂直和水平导数与自旋-2 传播子的收缩。最后，作者从辛形式的 Hamilton 矢量场显式实现独立推导这些括号，为研究零约束代数、可观测量和量子化提供经典正则框架。",
+        "one_liner": "在零超曲面上构造广义相对论的体运动学 Poisson 结构与正则相空间，并导出非局域自旋-2 括号。",
+        "keywords": [
+          "零超曲面",
+          "正则相空间",
+          "Poisson 括号",
+          "Carroll 推动",
+          "Ehresmann 联络",
+          "Dirac 约化",
+          "约束代数",
+          "量子化"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典广义相对论的正则相空间与约束分析，涉及零超曲面和 Carroll 推动，与用户“经典引力/广义相对论”支线相关，但不直接涉及全息超流、探针膜或具体全息对偶。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2610.29956v2": {
+      "arxiv_id": "2610.29956",
+      "version": 2,
+      "title": "Carrollian Symmetries and Dynamical Entropy",
+      "abstract": "Carrollian geometry has recently emerged as the proper language to understand the geometry of null hypersurfaces from an intrinsic perspective. In this paper, we demonstrate that the Noether charge associated with the intrinsic conformal symmetry of Carrollian manifolds yields exactly the dynamical entropy formula recently proposed by Hollands, Wald and Zhang. This result follows directly from the requirement that the gravitational phase space induced on a finite distance null hypersurface be anomaly-free, in a covariant phase space sense. We then show that a linearized perturbation of this dynamical entropy charge, sourced by an external matter perturbation falling across the hypersurface, satisfies a physical process first law. Moreover, upon imposing the classical null energy condition, a linearized second law holds for the dynamical entropy. We then turn to a semi-classical generalization of this construction, where we argue that a notion of dynamical generalized entropy follows from considering perturbations sourced by external quantum matter. By imposing the quantum null energy condition (QNEC), we find a generalized second law for a linearized perturbation of the dynamical generalized entropy. Finally, we use our results to speculate on relations to the quantum focusing conjecture.",
+      "authors": [
+        "Michael Imseis"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.948428+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2610.29956v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.29956v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.8,
+        "primary_topic": "dS/天球/平直时空/BMS-Carroll",
+        "secondary_topics": [
+          "经典引力/广义相对论",
+          "黑洞/量子引力/信息"
+        ],
+        "title_zh": "Carrollian 对称性与动力学熵",
+        "abstract_zh": "Carrollian 几何近年来成为从内禀视角理解零超曲面几何的合适语言。本文证明，Carrollian 流形的内禀共形对称性所对应的 Noether 荷，恰好给出 Hollands、Wald 与 Zhang 最近提出的动力学熵公式。该结果直接来自协变相空间意义下有限距离零超曲面上诱导引力相空间无反常的要求。随后作者表明，由穿过该超曲面的外部物质扰动所源的该动力学熵荷线性微扰满足物理过程第一定律；并且在经典零能量条件下，动力学熵的线性化第二定律成立。文章进一步讨论半经典推广，认为由外部量子物质源出的扰动可给出动力学广义熵的概念；通过施加量子零能量条件（QNEC），得到动力学广义熵线性微扰的广义第二定律。最后，作者用这些结果推测其与量子聚焦猜想的联系。",
+        "one_liner": "证明 Carrollian 内禀共形对称性的 Noether 荷给出 Hollands-Wald-Zhang 动力学熵，并导出线性化第一、第二定律及半经典广义熵版本。",
+        "keywords": [
+          "Carrollian 几何",
+          "动力学熵",
+          "零超曲面",
+          "协变相空间",
+          "Noether 荷",
+          "量子零能量条件",
+          "广义第二定律",
+          "量子聚焦猜想"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文涉及零超曲面、协变相空间、动力学熵和广义第二定律，属于经典引力与半经典引力基础，和用户重点标签中的经典引力/广义相对论相关；但不涉及全息超流超导、探针膜、QNM 或具体 AdS/CFT 模型，因此只部分相关。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.11452v2": {
+      "arxiv_id": "2612.11452",
+      "version": 2,
+      "title": "Fermionic Backreaction on Gravitating Electroweak Sphalerons",
+      "abstract": "We investigate self-consistent fermionic bound states in gravitating electroweak sphaleron backgrounds within the Einstein-SU(2) Yang-Mills-Higgs system, including the backreaction of an occupied fermionic bound state with $N_F=1$ or $3$. We construct the sphaleron barrier at fixed Chern-Simons number and study the associated fermionic spectral flow. While weak Yukawa coupling only moderately deforms the barrier, sufficiently heavy fermions change its structure qualitatively and lead to additional stationary solutions. For some of these solution families, the occupied fermion level approaches the negative continuum at both ends of the constrained path. Variation of the gravitational coupling gives two sphaleron branches. On the excited branch (e), the rescaled bosonic core approaches the fundamental Bartnik-McKinnon solution when the electroweak scale becomes negligible compared with the Planck scale, while on the regular branch (r) the solutions reach the flat space limit. In the test-field limit, we also recover the known normalizable fermionic zero mode on the Bartnik-McKinnon background. At strong Yukawa coupling, the excited branch appears to approach a limiting configuration with a central curvature singularity. Within the mean-field approximation, strong fermionic backreaction also produces regions of negative energy density and regular solutions with zero or negative ADM energy.",
+      "authors": [
+        "Hendrik Mennenga",
+        "Jutta Kunz",
+        "Yakov Shnir"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.948678+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.11452v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.11452v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.94,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "非均匀态/孤子/涡旋/畴壁"
+        ],
+        "title_zh": "引力电弱斯法莱隆上的费米子反作用",
+        "abstract_zh": "我们研究 Einstein-SU(2) Yang-Mills-Higgs 系统中引力电弱 sphaleron 背景下的自洽费米子束缚态，并包含占据的费米子束缚态（N_F=1 或 3）的反作用。我们在固定 Chern-Simons 数下构造 sphaleron 势垒，并研究相关的费米子谱流。弱 Yukawa 耦合只会适度改变势垒，而足够重的费米子会定性改变其结构并导致额外的定态解。对于其中一些解族，被占据的费米子能级在约束路径两端都趋近负连续谱。改变引力耦合会得到两个 sphaleron 分支。在激发分支 (e) 上，当电弱标度相对于 Planck 标度可忽略时，重新标度的玻色子核心趋近基本 Bartnik-McKinnon 解；而在正则分支 (r) 上，解达到平直空间极限。在试探场极限下，我们还恢复了 Bartnik-McKinnon 背景上已知的可归一化费米子零模。在强 Yukawa 耦合下，激发分支似乎趋近具有中心曲率奇点的极限构型。在平均场近似内，强费米子反作用还会产生负能量密度区域，以及具有零或负 ADM 能量的正则解。",
+        "one_liner": "研究引力电弱 sphaleron 中费米子束缚态的反作用、谱流及引力耦合分支，发现重费米子和强耦合可改变势垒结构并产生负能量密度或非正 ADM 能量的解。",
+        "keywords": [
+          "引力电弱 sphaleron",
+          "Einstein-SU(2) Yang-Mills-Higgs",
+          "费米子反作用",
+          "Bartnik-McKinnon 解",
+          "费米子谱流",
+          "ADM 能量",
+          "曲率奇点"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文直接属于经典引力/广义相对论与引力孤子、引力电弱 sphaleron 的研究，符合经典引力重点标签；但其框架不是 AdS/CFT 或全息对偶，因此对全息主线的直接相关性为中等。",
+        "focus_tags": [
+          "经典引力/广义相对论",
+          "畴壁/孤子/涡旋/非均匀"
+        ]
+      }
+    },
+    "2612.22171v2": {
+      "arxiv_id": "2612.22171",
+      "version": 2,
+      "title": "The Clock Remembers What the Horizon Forgets: Displacement Memory of Two Nearly-AdS$_2$ Black Holes",
+      "abstract": "Gravitational memory is the permanent offset that a burst of radiation leaves on distant clocks and rulers, even though spacetime returns to its original state. We ask whether a nearly-AdS$_2$ black hole can keep such a record. We couple two SYK systems with independent disorder by a bilinear link that is switched on and later off. The bulk dual is two disconnected Jackiw-Teitelboim black holes whose matter fields are joined only at their boundaries, by a time-dependent double-trace condition. The work done by the link is shared between the horizons and a cloud of correlated fermion pairs bound to the boundary. For a free bulk fermion of any dimension $0<\\Delta<1/2$ we prove that the heat it carries across the horizon is the cloud's energy density at the bifurcation point divided by $2\\Delta$, the dimension of the link. At $\\Delta=1/4$ this is a fraction $\\Gamma(3/4)^4/\\pi\\approx0.72$ of the Clausius heat; the rest is a static dressing of the horizon by the cloud, and a slow opening conserves the generalized entropy. Two protocols that do equal work leave identical black holes, yet their boundary clocks end up shifted relative to each other. The shift grows linearly with the time the link stays open, with coefficient $\\ln(\\beta J)+c_0-1$: a push on the boundary particle minus a Clausius heat, and the clock responds causally within the thermal time $\\beta/2\\pi$. Large-$N$ equilibrium solutions confirm the underlying heating ratio to a few percent, and real-time Kadanoff-Baym solutions at $\\beta J=10$ and $50$ confirm the clock relation and show the shift freezing once the link is off. The same protocols leave a frozen difference of about 10% in the Renyi-2 mutual information. A strong link opens a gap $\\propto g^2/J$ without a phase transition and without a Maldacena-Qi wormhole.",
+      "authors": [
+        "Ali Vahedi"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el",
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:36:35.948761+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.22171v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.22171v2",
+      "classification": {
+        "is_theoretical_holography": true,
+        "is_classical_gravity": false,
+        "confidence": 0.96,
+        "primary_topic": "JT/SYK/AdS2/矩阵模型",
+        "secondary_topics": [
+          "黑洞/量子引力/信息",
+          "纠缠/复杂度/量子信息",
+          "AdS/CFT 基础与字典",
+          "非平衡/热化/输运/混沌/QNM"
+        ],
+        "title_zh": "时钟记得视界所遗忘的：两个近 AdS2 黑洞的位移记忆",
+        "abstract_zh": "引力记忆是辐射爆发在远处时钟和尺子上留下的永久偏移，即便时空回到原状态。我们追问近 AdS2 黑洞能否保留这样的记录。我们将两个具有独立无序的 SYK 系统通过一个先开后关的双线性耦合连接。其体对偶是两个不连通的 Jackiw-Teitelboim 黑洞，物质场仅通过时间依赖的双迹条件在边界处相连。耦合所做的功由视界以及束缚在边界上的相关费米子对云共享。对于任意维度 0<Δ<1/2 的自由体费米子，我们证明它跨视界携带的热量等于分岔点处云的能量密度除以 2Δ，即耦合的维度。在 Δ=1/4 时，这相当于 Clausius 热的 Γ(3/4)^4/π≈0.72 比例；其余部分是云对视界的静态修饰，缓慢打开耦合保持广义熵。两种做相同功的协议留下相同黑洞，但它们的边界时钟最终彼此相对偏移。该偏移随耦合保持打开的时间线性增长，系数为 ln(βJ)+c0-1：这是对边界粒子的推力减去 Clausius 热，时钟在热时间 β/2π 内因果响应。大 N 平衡解在几个百分点精度上确认了底层加热比，而在 βJ=10 和 50 的实时 Kadanoff-Baym 解确认了时钟关系，并显示耦合关闭后偏移冻结。相同协议在 Renyi-2 互信息中留下约 10% 的冻结差异。强耦合打开一个 ∝ g^2/J 的能隙，没有相变，也没有 Maldacena-Qi 虫洞。",
+        "one_liner": "在两个通过时间依赖双迹耦合连接的近 AdS2 JT/SYK 黑洞中，边界时钟会记录视界所遗忘的位移记忆，其偏移由耦合做功与跨视界热量的差异决定。",
+        "keywords": [
+          "AdS2/CFT1",
+          "JT 黑洞",
+          "SYK 模型",
+          "双迹耦合",
+          "引力记忆",
+          "位移记忆",
+          "广义熵",
+          "Renyi-2 互信息",
+          "Kadanoff-Baym",
+          "Maldacena-Qi 虫洞"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文直接研究 SYK/JT 近 AdS2 全息对偶中的时间依赖双迹耦合与位移记忆，属于 multi-trace 支线，并涉及黑洞信息、广义熵和互信息。",
+        "focus_tags": [
+          "multi-trace"
+        ]
+      }
+    },
+    "2603.08067v2": {
+      "arxiv_id": "2603.08067",
+      "version": 2,
+      "title": "The Interior of the Scalar Hairy Black Hole with an Inverted Higgs Potential: Scalar--Kasner Morphology Near the Singularity",
+      "abstract": "We investigate the interior structure of asymptotically flat hairy black holes (HBHs) arising in the Einstein--Klein--Gordon theory with nonpositive-definite scalar potentials, with nontrivial scalar hair at the event horizon. Motivated by the Strong Cosmic Censorship conjecture, we determine whether these solutions admit an inner Cauchy horizon and examine how the scalar hair modifies the central singularity. By numerically integrating the field equations inward from the event horizon, we study the curvature, metric functions, and scalar field in the interior. Both Ricci and Kretschmann scalars diverge at $r = 0$, confirming a curvature singularity. The weak energy condition is violated over finite regions inside the horizon, but is restored near the singularity where the scalar kinetic energy dominates the potential. Near the singularity, the metric functions exhibit power-law behaviour, and the scalar field depends logarithmically on radius. Using the proper interior time, the near-singularity HBH metric can be mapped onto the kinetic-dominated scalar--Kasner form. The fitted metric and scalar exponents satisfy the scalar--Kasner constraints and form a one-parameter family. A critical solution occurs at $\\phi_H^{\\mathrm{crit}}\\simeq2.33964$, where the longitudinal scale factor approaches a constant. Increasing the scalar hair drives a transition from a point-like singularity, through a barrel-like critical configuration, to a cigar-like singularity. The metric function $N$ remains negative throughout the interior with no additional root. The singularity remains spacelike, and no inner Cauchy horizon is found along the numerical branch. Thus, increasing scalar hair changes the anisotropic morphology of the singularity without altering its causal character.",
+      "authors": [
+        "Xiao Yan Chew",
+        "Kok-Geng Lim",
+        "Dong-han Yeom"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.949034+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2603.08067v2",
+      "pdf_url": "https://arxiv.org/pdf/2603.08067v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.94,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "黑洞/量子引力/信息"
+        ],
+        "title_zh": "带反转希格斯势的标量毛黑洞内部：奇点附近的标量–Kasner形态",
+        "abstract_zh": "本文研究渐近平直时空中由Einstein–Klein–Gordon理论产生的标量毛黑洞内部结构，标量势非正定，且事件视界处存在非平凡标量毛。受强宇宙监督猜想启发，作者判断这些解是否具有内柯西视界，并考察标量毛如何改变中心奇点。通过从事件视界向内数值积分场方程，研究了内部的曲率、度规函数和标量场。Ricci标量与Kretschmann标量在r=0处均发散，确认存在曲率奇点。弱能量条件在视界内有限区域被违反，但在奇点附近因标量动能主导势能而恢复。奇点附近度规函数呈幂律行为，标量场对半径呈对数依赖。利用内部固有时，可将近奇点标量毛黑洞度规映射到动能主导的标量–Kasner形式。拟合的度规与标量指数满足标量–Kasner约束，并构成单参数族。临界解出现在φ_H^crit≈2.33964处，此时纵向尺度因子趋于常数。增加标量毛会驱动从点状奇点、经桶状临界构型到雪茄状奇点的转变。度规函数N在整个内部保持为负，且无额外根。奇点仍为类空，沿该数值分支未发现内柯西视界。因此，增加标量毛改变奇点的各向异性形态，但不改变其因果性质。",
+        "one_liner": "数值研究表明，带标量毛的渐近平直黑洞内部奇点可由点状经桶状临界态变为雪茄状标量–Kasner奇点，但仍为类空且无内柯西视界。",
+        "keywords": [
+          "标量毛黑洞",
+          "Einstein-Klein-Gordon理论",
+          "标量–Kasner奇点",
+          "强宇宙监督",
+          "柯西视界",
+          "数值引力"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文直接研究经典广义相对论框架下的带标量毛黑洞内部、奇点形态与强宇宙监督问题，属于用户标注的“经典引力/广义相对论”支线；不涉及AdS/CFT全息构造。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2606.19433v3": {
+      "arxiv_id": "2606.19433",
+      "version": 3,
+      "title": "Exact Solution of the Non-minimally Coupled Klein-Gordon Equation in the Schwarzschild Star",
+      "abstract": "We present for the first time the exact solution of the massive Klein-Gordon equation in the Schwarzschild star (perfect-fluid, uniform-density, spherically-symmetric star), including the nonminimal curvature-scalar coupling. The solution is expressed in terms of the general Heun function. A geometry-induced algebraic coordinate transformation reveals a hidden Fuchsian structure that underlies the exact solvability. Known leading- and next-to-leading-order results are recovered in the low-compactness limit. The Buchdahl limit is shown to coincide with a confluent limit of the general Heun equation, and the solution reduces to the confluent Heun function. In the static limit, this reduces to the Gauss hypergeometric function. We derive a regularity condition for static modes and describe analytically the divergence in amplitude and oscillation wave vector of dynamic modes as they approach the pressure singularity at the center of the star.",
+      "authors": [
+        "Reynan A. Dulinayan",
+        "Kevin T. Grosvenor"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th",
+        "math-ph",
+        "math.MP"
+      ],
+      "updated": "2026-12-17T05:36:35.949159+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2606.19433v3",
+      "pdf_url": "https://arxiv.org/pdf/2606.19433v3",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.96,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "Schwarzschild星中非最小耦合Klein-Gordon方程的精确解",
+        "abstract_zh": "本文首次给出Schwarzschild星（均匀密度理想流体、球对称完美流体星）中带质量Klein-Gordon方程的精确解，并包含非最小曲率标量耦合。该解以广义Heun函数表示。一个由几何诱导的代数坐标变换揭示了支撑精确可解性的隐藏Fuchs型结构。在低致密性极限下可恢复已知的领头阶与次领头阶结果。文章表明Buchdahl极限对应于广义Heun方程的合流极限，解约化为合流Heun函数；在静态极限下进一步约化为Gauss超几何函数。作者导出了静态模的正则性条件，并解析描述了动力学模在趋近星体中心压强奇点时的振幅与振荡波矢发散。",
+        "one_liner": "首次用广义Heun函数精确求解Schwarzschild均匀密度星中带非最小曲率耦合的有质量Klein-Gordon方程，并分析Buchdahl极限、静态正则性及动力学模在中心压强奇点附近的行为。",
+        "keywords": [
+          "Schwarzschild star",
+          "Klein-Gordon equation",
+          "non-minimal coupling",
+          "general Heun function",
+          "Buchdahl limit",
+          "regularity condition",
+          "classical general relativity"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文主要研究广义相对论框架下均匀密度星内部的标量场方程精确解与正则性，属于经典引力/广义相对论支线；不涉及AdS/CFT、全息或量子引力信息问题。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2610.09216v3": {
+      "arxiv_id": "2610.09216",
+      "version": 3,
+      "title": "Logarithmic corrections to massive particle trajectories for the classical soft log theorems at leading order in $G$",
+      "abstract": "We study the logarithmic corrections to the asymptotic trajectories of massive particles. These corrections enter the calculation of the soft-log sector of the radiative field at null infinity in four-dimensional gravitational scattering. We first isolate the part of the metric which enters the particle equations of motion. We show that the nonlinear source can only affect this sector through homogeneous modes on the hyperboloid, and that matching to the proposed soft tower implies that these modes can be gauged away, except for the first mode. We show that this mode cannot affect the trajectory coefficients at leading order in $G$. We then invert the matter energy-momentum tensor on the particle worldlines to obtain the trajectory coefficients at leading order in $G$ and at every logarithmic order using Legendre polynomials. The first two coefficients reproduce the known results at orders $G$ and $G^2$.",
+      "authors": [
+        "T. H. Nadai"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.949275+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2610.09216v3",
+      "pdf_url": "https://arxiv.org/pdf/2610.09216v3",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.95,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "dS/天球/平直时空/BMS-Carroll"
+        ],
+        "title_zh": "经典软对数定理在G领头阶下大质量粒子轨迹的对数修正",
+        "abstract_zh": "本文研究大质量粒子渐近轨迹的对数修正；这些修正进入四维引力散射中零无穷远辐射场的软对数扇区计算。作者首先分离出进入粒子运动方程的度规部分，证明非线性源只能通过双曲面上的齐次模影响该扇区，而与所提出的软模塔匹配意味着除第一模外这些模均可通过规范变换消除；并证明该第一模在G领头阶不能影响轨迹系数。随后，作者反演粒子世界线上的物质能动张量，利用Legendre多项式得到G领头阶以及每个对数阶的轨迹系数；前两个系数复现了G阶和G^2阶的已知结果。",
+        "one_liner": "研究四维引力散射中经典软对数扇区对应的大质量粒子渐近轨迹对数修正，并给出G领头阶各对数阶的轨迹系数。",
+        "keywords": [
+          "经典软对数定理",
+          "大质量粒子轨迹",
+          "引力散射",
+          "零无穷远",
+          "渐近轨迹",
+          "对数修正",
+          "能动张量",
+          "Legendre多项式"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典引力/广义相对论支线，讨论四维经典引力散射中的软对数修正与渐近粒子轨迹，但不涉及全息、黑洞或用户列出的其他重点方向。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.05995v2": {
+      "arxiv_id": "2612.05995",
+      "version": 2,
+      "title": "Does nonlinear electrodynamics violate cosmic distance duality?",
+      "abstract": "The Etherington relation, also known as the cosmic distance duality relation (DDR), is a fundamental component of the standard cosmological model that relates the luminosity distance $D_\\mathrm{L}(z)$ and the angular diameter distance $D_\\mathrm{A}(z)$ via $D_\\mathrm{L}(z)=(1+z)^2\\, D_\\mathrm{A}(z)$, for a source at some redshift $z$, and holds as long as the photon number is conserved, gravity is described by a metric theory and photons travel on null geodesics. Here we demonstrate that within the context of General Relativity, nonlinear electrodynamics (NED), i.e. nonlinear extensions of Maxwell's theory, also satisfy the DDR in the absence of background fields for a broad class of models, contrary to claims made for related couplings. We point out that the perceived apparent violation of the DDR arises only when the Maxwell energy-momentum tensor, as reconstructed by an observer out of the electric and magnetic fields, is used in place of the NED one. Then, we solve the complete field equations to first order in the nonlinearity parameter, which requires the post-geometric invariant, and show that the DDR holds at leading geometric-optics order, at first order in the coupling, and for shear-free ray bundles. Finally, we also consider an outgoing radial wave propagating in an expanding universe and we first confirm explicitly our previous more general analysis, but we also find the specific form of the field invariant $\\mathcal{F}$, i.e. the Maxwell Lagrangian. We find the invariant depends on both the wave polarization and the NED coupling, thus potentially providing further ways to test these theories in the future.",
+      "authors": [
+        "Gustavo Gancedo Crespo",
+        "Rub\\'en Arjona",
+        "Antonio De Felice",
+        "Savvas Nesseris"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-th"
+      ],
+      "updated": "2026-12-17T05:36:35.949546+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-th",
+      "abs_url": "https://arxiv.org/abs/2612.05995v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.05995v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.94,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "宇宙学/膜世界/其他"
+        ],
+        "title_zh": "非线性电动力学是否违反宇宙距离对偶关系？",
+        "abstract_zh": "Etherington 关系，即宇宙距离对偶关系（DDR），是标准宇宙学模型的基本组成部分，它通过 D_L(z)=(1+z)^2 D_A(z) 将光度距离与角直径距离联系起来；只要光子数守恒、引力由度规理论描述且光子沿零测地线传播，该关系就成立。本文证明，在广义相对论框架内，非线性电动力学（NED，即麦克斯韦理论的非线性扩展）在无背景场时对一大类模型同样满足 DDR，这与针对相关耦合所提出的说法相反。作者指出，看似违反 DDR 的情况只会在观察者根据电场和磁场重构的麦克斯韦能量-动量张量被用来替代 NED 能量-动量张量时出现。随后，他们求解到非线性参数一阶的完整场方程，其中需要用到“后几何不变量”，并证明 DDR 在几何光学主导阶、耦合一阶以及无剪切射线束情形下成立。最后，他们考虑在膨胀宇宙中传播的外向径向波，明确证实了先前更一般的分析，并给出了场不变量 F（即麦克斯韦拉格朗日量）的具体形式；发现该不变量同时依赖波偏振和 NED 耦合，从而可能为未来检验这些理论提供更多途径。",
+        "one_liner": "在广义相对论中，非线性电动力学在无背景场时对一大类模型仍满足宇宙距离对偶关系，表观违反源于误用麦克斯韦能量-动量张量。",
+        "keywords": [
+          "宇宙距离对偶关系",
+          "非线性电动力学",
+          "广义相对论",
+          "几何光学",
+          "零测地线",
+          "膨胀宇宙",
+          "场不变量"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典引力与宇宙学中的广义相对论/非线性电动力学检验，涉及经典时空与零测地线传播；不属于全息研究，但符合用户重点标签中的经典引力/广义相对论支线。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.25303v1": {
+      "arxiv_id": "2612.25303",
+      "version": 1,
+      "title": "Augmenting Effective-One-Body Waveforms with Quadratic Quasinormal Modes",
+      "abstract": "We extend the post-merger portion of the effective-one-body model TEOBResumS, describing black hole binary merger signals, to include the dominant quasinormal mode quadratic coupling predicted by second-order black-hole perturbation theory. We incorporate the stationary (2,2,0)x(2,2,0) contribution into the late-time portion of the (l,|m|)=(4,4) harmonic, where the non-linear term is fixed by the parent linear (2,2,0) mode via the complex amplitude ratio predicted by perturbation theory. Lacking an analytical model for the early post-merger regime, we describe its dynamical-to-stationary transition through an activation function and calibrate the resulting waveform to nonprecessing, quasi-circular numerical-relativity simulations across the binary parameter space. The resulting model substantially improves agreement with numerical relativity, reducing the mean of the mismatches by more than an order of magnitude. Our results show that incorporating black hole perturbation theory predictions can significantly improve models of comparable-mass mergers employed in astrophysical inference, an important step to match the requirements of high-signal-to-noise observations with current and next-generation gravitational-wave detectors.",
+      "authors": [
+        "Francesco Crescimbeni",
+        "Gregorio Carullo"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE",
+        "hep-ph"
+      ],
+      "updated": "2026-12-17T05:37:30.828592+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.25303v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25303v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.97,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "非平衡/热化/输运/混沌/QNM"
+        ],
+        "title_zh": "用二次准正规模增强有效单体波形",
+        "abstract_zh": "我们扩展了描述黑洞双星并合信号的有效单体模型 TEOBResumS 的并合后部分，纳入二阶黑洞微扰理论预言的主导准正规模二次耦合。我们将定态的 (2,2,0)x(2,2,0) 贡献加入 (l,|m|)=(4,4) 谐波的晚期部分，其中非线性项由母线性 (2,2,0) 模通过微扰理论预言的复振幅比固定。由于缺乏早期并合后阶段的解析模型，我们用激活函数描述其从动力学到定态的过渡，并在双星参数空间内将所得波形校准到非进动、准圆数值相对论模拟。该模型显著改善与数值相对论的符合，将失配平均值降低一个数量级以上。结果表明，纳入黑洞微扰理论预言可显著改进用于天体物理推断的等质量并合模型，这是满足当前及下一代引力波探测器高信噪比观测要求的重要一步。",
+        "one_liner": "在 TEOBResumS 并合后波形中加入二阶准正规模二次耦合，并用数值相对论校准，使失配平均降低一个数量级以上。",
+        "keywords": [
+          "有效单体模型",
+          "准正规模",
+          "二次耦合",
+          "黑洞微扰理论",
+          "数值相对论",
+          "引力波波形",
+          "并合后信号"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文直接属于经典引力与引力波波形建模，涉及 QNM 和非线性演化，但并非全息或量子引力研究。",
+        "focus_tags": [
+          "经典引力/广义相对论",
+          "QNM与非线性演化"
+        ]
+      }
+    },
+    "2612.25305v1": {
+      "arxiv_id": "2612.25305",
+      "version": 1,
+      "title": "Ringdown Universality of Generic Plunges",
+      "abstract": "We compute the ringdowns of generic plunges, in which a small body falls into a Kerr black hole from an eccentric and inclined orbit. Although the plunge waveforms differ markedly, the ensuing ringdowns exhibit a similar hierarchy of damped quasinormal modes, which we term ringdown universality. We find that eccentricity barely changes this hierarchy and preserves the universality, whereas inclination enhances the overtones and mirror modes and thereby breaks it. Nonetheless, the principal axis of the radiation precesses at a universal rate determined by the quasinormal-mode frequencies. These results reveal how the orbital dynamics before merger shape the ringdown, which is important for ringdown modeling and black hole spectroscopy.",
+      "authors": [
+        "Yucheng Yin",
+        "Rico K. L. Lo",
+        "Daiki Watarai",
+        "Yanbei Chen"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.828688+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.25305v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25305v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.96,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "非平衡/热化/输运/混沌/QNM"
+        ],
+        "title_zh": "一般落入过程的铃宕普适性",
+        "abstract_zh": "我们计算了一般落入过程的铃宕：一个小天体从偏心且倾斜的轨道落入 Kerr 黑洞。尽管落入阶段的波形差异显著，随后的铃宕却表现出相似的阻尼准正规模层级，我们称之为铃宕普适性。我们发现偏心率几乎不改变这一层级并保持普适性，而倾角会增强泛音和镜像模，从而破坏普适性。尽管如此，辐射的主轴仍以由准正规模频率决定的普适速率进动。这些结果揭示了并合前的轨道动力学如何塑造铃宕，对铃宕建模和黑洞光谱学具有重要意义。",
+        "one_liner": "研究偏心倾斜轨道小天体落入 Kerr 黑洞后的铃宕，发现偏心率保持准正规模层级的普适性而倾角会增强泛音与镜像模并破坏它。",
+        "keywords": [
+          "Kerr 黑洞",
+          "铃宕",
+          "准正规模",
+          "黑洞光谱学",
+          "偏心轨道",
+          "倾斜轨道",
+          "泛音",
+          "镜像模"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文属于经典广义相对论与黑洞铃宕/QNM 研究，直接匹配“经典引力/广义相对论”和“QNM与非线性演化”支线；不涉及 AdS/CFT 或全息。",
+        "focus_tags": [
+          "经典引力/广义相对论",
+          "QNM与非线性演化"
+        ]
+      }
+    },
+    "2612.25330v1": {
+      "arxiv_id": "2612.25330",
+      "version": 1,
+      "title": "Collapse Dynamics and Radiation of Scalarized Neutron Stars With Realistic Equations of State",
+      "abstract": "Through three-dimensional numerical-relativity simulations we characterize the tensor and scalar gravitational radiation emitted during the collapse of scalarized, supramassive neutron stars to black holes in massive scalar-tensor gravity. Our progenitors span dimensionless spin parameters $\\chi=0.25-0.35$ and allow for one of the heaviest and most rapidly rotating pulsars in the Galaxy, PSR J0952-0607, to exist as a stable solution. We simulate the collapse for a set of different equations of state and of coupling parameters. We study and characterize the dynamical process through the instant of horizon formation and descalarization. In every model, as the central region of the star is compressed, the scalar field is expelled into an oblate shell that is subsequently radiated away as the horizon is formed. The shell is only mildly deformed due to rotation, and as a result, the energy radiated through the scalar channel is mostly monopolar ($\\sim10^{-4}M_\\odot c^2$), with the quadrupolar contribution being $10^{-4}$ times smaller than the monopolar one and $10\\%$ of the tensor gravitational-wave radiated energy. We find that the energy radiated through the scalar channel scales with the mass of the star and the mass of the field following an empirical relation. This scalar radiation can reach detectable signal-to-noise ratios for sources beyond 10 kpc only for the lightest scalar field masses, while our most massive scalars allow detection only for sources within 1 kpc. Detectability in all cases is limited to Galactic sources.",
+      "authors": [
+        "Jos\\'e Carlos Olvera-M.",
+        "Daniela D. Doneva",
+        "Pablo Cerd\\'a-Dur\\'an",
+        "Jos\\'e A. Font",
+        "Stoytcho S. Yazadjiev"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.828741+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.25330v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25330v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.98,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "具有真实状态方程的标量化中子星坍缩动力学与辐射",
+        "abstract_zh": "本文通过三维数值相对论模拟，研究在大质量标量-张量引力中，标量化超大质量中子星坍缩为黑洞时发出的张量与标量引力辐射。前身星的无量纲自旋参数为 χ=0.25-0.35，并允许银河系中最重、旋转最快的脉冲星之一 PSR J0952-0607 作为稳定解存在。作者针对不同状态方程和耦合参数模拟坍缩，刻画视界形成和去标量化瞬间的动力学过程。在所有模型中，恒星中心区域被压缩时标量场被排入扁椭球壳层，随后在视界形成时辐射出去。该壳层仅因旋转发生轻微形变，因此标量通道辐射能量主要为单极成分（约 10^-4 M⊙c^2），四极成分比单极成分小 10^-4 倍，约为张量引力波辐射能量的 10%。标量通道辐射能量与恒星质量和场质量满足一个经验标度关系。对于最轻的标量场质量，标量辐射的信噪比可对超过 10 kpc 的源达到可探测水平；而对最重的标量场，仅 1 kpc 内的源可能被探测。所有情况下可探测性都限于银河系内源。",
+        "one_liner": "三维数值相对论模拟显示，标量化超大质量中子星坍缩时标量场被排成扁壳并主要以单极标量辐射释放，且可探测性限于银河系内。",
+        "keywords": [
+          "标量化中子星",
+          "标量-张量引力",
+          "数值相对论",
+          "引力波",
+          "标量辐射",
+          "黑洞形成",
+          "状态方程"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典引力与数值相对论分支，涉及中子星坍缩、黑洞形成和引力波辐射，可直接对应“经典引力/广义相对论”重点标签；但不涉及全息或量子信息主题。",
+        "focus_tags": [
+          "经典引力/广义相对论",
+          "QNM与非线性演化"
+        ]
+      }
+    },
+    "2612.25462v1": {
+      "arxiv_id": "2612.25462",
+      "version": 1,
+      "title": "Gravitational wave $w$-modes of rapidly rotating relativistic stars",
+      "abstract": "We use the Einstein Toolkit to simulate rotating neutron stars in fully nonlinear general relativity for four polytropic equations of state, from soft to stiff, up to mass shedding. We obtain the first $w$-mode frequencies and damping times for rapidly rotating stars with full fluid-spacetime coupling and no slow-rotation approximation. Incoming gravitational-wave pulses excite two branches. From a nonrotating range of 7.2-9.7 kHz, the counter-rotating frequency falls to about 4.7 kHz near mass shedding, while the co-rotating frequency rises to 10.4 kHz. The counter-rotating damping time increases by up to a factor of 3.4, while the co-rotating mode remains short-lived. A fourth-power frequency rescaling describes both damping trends and also applies to nonrotating stars. Normalised to their nonrotating values, the $w$-mode frequencies track the fundamental Kerr quasinormal mode at the same mass and angular momentum to within a few per cent, suggesting that spacetime angular momentum governs the splitting. The damping-rate splitting, $M(\\omega_I^+-\\omega_I^-)/2=0.133 J/M^2$, is insensitive to the equation of state and compactness and matches the Kerr frequency splitting. Rotation inverts the static fluid-mode ordering. The counter-rotating $f$-mode crosses zero frequency in every sequence, satisfying the necessary condition for the Chandrasekhar-Friedman-Schutz instability, and the counter-rotating $p_1$-mode falls to 0.8-2.0 kHz. These shifts favour gravitational-wave asteroseismology of newborn neutron stars and merger remnants. Universal relations for all three mode frequencies and the $w$-mode damping times are accurate to a few per cent for $w$- and $p_1$-modes and about ten per cent for $f$-modes. Joint $f$- and $p_1$-mode measurements would overdetermine the stellar parameters.",
+      "authors": [
+        "Kostas D. Kokkotas",
+        "Miguel Gracia-Linares",
+        "Pablo Laguna",
+        "Athanasios Stavropoulos"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.828812+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.25462v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25462v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.99,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "非平衡/热化/输运/混沌/QNM"
+        ],
+        "title_zh": "快速旋转相对论性恒星的引力波 w 模",
+        "abstract_zh": "我们使用 Einstein Toolkit 对四种从软到硬的多方状态方程、直至质量脱落极限的旋转中子星进行全非线性广义相对论模拟。首次获得无慢转近似、完全流体-时空耦合的快速旋转星体 w 模频率和阻尼时间。入射引力波脉冲激发两支模式。非旋转情况下频率范围为 7.2–9.7 kHz；在质量脱落附近，反向旋转频率降至约 4.7 kHz，而同向旋转频率升至 10.4 kHz。反向旋转阻尼时间最多增加 3.4 倍，而同向模式仍为短寿命。频率的四次方重标度可描述两种阻尼趋势，并同样适用于非旋转星。将频率归一化到其非旋转值后，w 模频率在几个百分点内跟踪同质量和角动量的 Kerr 基频准正规模，表明时空角动量主导频率分裂。阻尼率分裂 M(ω_I^+−ω_I^-)/2=0.133 J/M^2 对状态方程和致密度不敏感，并与 Kerr 频率分裂相符。旋转反转了静态流体模的排序。反向旋转 f 模在每个序列中穿过零频，满足 Chandrasekhar–Friedman–Schutz 不稳定性的必要条件；反向旋转 p_1 模降至 0.8–2.0 kHz。这些频移有利于新生中子星和并合残骸的引力波星震学。所有三种模式频率及 w 模阻尼时间的普适关系对 w 模和 p_1 模准确到几个百分点，对 f 模约为百分之十。联合测量 f 模和 p_1 模将可超定恒星参数。",
+        "one_liner": "全非线性广义相对论模拟快速旋转中子星的 w 模等引力波振荡模，揭示旋转导致的分裂、CFS 不稳定性条件及普适关系。",
+        "keywords": [
+          "旋转中子星",
+          "w 模",
+          "准正规模",
+          "Einstein Toolkit",
+          "全非线性广义相对论",
+          "Chandrasekhar-Friedman-Schutz 不稳定性",
+          "引力波星震学",
+          "普适关系"
+        ],
+        "importance": "high",
+        "relevance": "high",
+        "relevance_reason": "论文属于用户明确关注的经典引力/广义相对论与 QNM/非线性演化支线，直接研究旋转中子星的全非线性广义相对论引力波振荡模；不涉及 AdS/CFT 或全息。",
+        "focus_tags": [
+          "经典引力/广义相对论",
+          "QNM与非线性演化"
+        ]
+      }
+    },
+    "2612.25627v1": {
+      "arxiv_id": "2612.25627",
+      "version": 1,
+      "title": "Adaptive gravitational-wave inference and decision-making at catalogue scale",
+      "abstract": "Gravitational-wave (GW) inference pipelines currently rely on experts to inspect events, choose follow-ups, and curate GW catalogues. Fast GW parameter estimation (PE) makes this loop the bottleneck. We automate this judgement using open-weight large language models (LLMs) that request follow-ups and evaluate outcomes. Across $10^{4}$ simulated events, our system runs autonomously from initial PE through to the recovery of the input mass distribution. This provides a path to automated GW catalogues, auditable decision trails, and decision-making modelled as part of the selection function.",
+      "authors": [
+        "Nikhil Sarin",
+        "James Alvey"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.IM"
+      ],
+      "updated": "2026-12-17T05:37:30.828956+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.25627v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25627v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.78,
+        "primary_topic": "宇宙学/膜世界/其他",
+        "secondary_topics": [
+          "经典引力/广义相对论"
+        ],
+        "title_zh": "星表尺度上的自适应引力波推断与决策",
+        "abstract_zh": "当前引力波推断流程依赖专家检查事件、选择后续观测并整理引力波星表；快速引力波参数估计使这一闭环成为瓶颈。我们使用开放权重的大语言模型来自动化这种判断，由其请求后续观测并评估结果。在10^4个模拟事件中，该系统从初始参数估计自主运行，直至恢复输入质量分布。这为自动化引力波星表、可审计的决策轨迹以及将决策建模为选择函数的一部分提供了路径。",
+        "one_liner": "利用开放权重LLM自动化引力波参数估计、后续观测决策和星表整理，并在模拟事件中恢复输入质量分布。",
+        "keywords": [
+          "引力波",
+          "参数估计",
+          "大语言模型",
+          "自动化决策",
+          "引力波星表",
+          "选择函数"
+        ],
+        "importance": "normal",
+        "relevance": "low",
+        "relevance_reason": "涉及引力波参数估计与星表自动化流程，但不涉及全息、量子引力或广义相对论理论机制；仅与经典引力/引力波支线在方法学和观测分析层面弱相关。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.25897v1": {
+      "arxiv_id": "2612.25897",
+      "version": 1,
+      "title": "Spacetime reconstruction from correlations: Curvature inversion and the coarse-grained arrow of time",
+      "abstract": "We study when classical field correlations determine spacetime geometry and when the ensuing geometry reveals the statistics of its source. A controlled Gaussian readout recovers local spatial geometry. For dynamical data, the correlation kernel determines a propagation cone under a rank condition, and two probes with different known masses fix its absolute scale. In a self-consistent, spatially flat and isotropic universe sourced by a single wavenumber shell, curvature evolution distinguishes states with the same initial entropy and stress but opposite field-momentum correlations. With independent records, growth of the maximum entropy at fixed covariance is encoded in a geometric monotone. A reversible two-shell example gives apparent entropy production when its geometry is fitted with a single shell. If the physical spectrum is independently confined to a finite band, a bound limits the contribution that unresolved reversible modes can make to the geometric signal.",
+      "authors": [
+        "Yuanzhang Cui"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.829211+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.25897v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25897v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.78,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "宇宙学/膜世界/其他",
+          "非平衡/热化/输运/混沌/QNM"
+        ],
+        "title_zh": "从关联重构时空：曲率反演与粗粒化的时间箭头",
+        "abstract_zh": "本文研究经典场关联何时能够确定时空几何，以及由此得到的几何何时反映其源的统计性质。受控的高斯读出可恢复局域空间几何。对于动力学数据，在秩条件下关联核确定传播锥，而两个已知不同质量的探针可固定其绝对尺度。在由单一波数壳层源驱动的自洽、空间平坦且各向同性宇宙中，曲率演化能够区分初始熵与应力相同但场—动量关联相反的状态。对于独立记录，固定协方差下最大熵的增长被编码为一个几何单调量。一个可逆的双壳层例子在将其几何拟合为单壳层时会产生表观熵产生。若物理谱被独立限制在有限频带内，则存在一个界限，限制未分辨的可逆模式对几何信号的贡献。",
+        "one_liner": "论文探讨由经典场关联反演时空曲率与几何，并分析单壳层/双壳层拟合下的粗粒化时间箭头和表观熵产生。",
+        "keywords": [
+          "时空重构",
+          "曲率反演",
+          "场关联",
+          "传播锥",
+          "粗粒化时间箭头",
+          "熵产生",
+          "各向同性宇宙"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典引力/时空几何与宇宙学支线，涉及从关联重构几何、曲率反演及粗粒化时间箭头；不涉及全息超流超导、p波/多分量序参量等用户重点全息方向。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.25924v1": {
+      "arxiv_id": "2612.25924",
+      "version": 1,
+      "title": "Probing dark matter using gravitational-wave strong lensing: Characterisation of systematic errors",
+      "abstract": "Strongly lensed gravitational-wave (GW) events could probe the nature of dark matter through their abundance and time-delay distribution. In previous work (Phys. Rev. Lett. 135, 111402 (2025)), we showed that next-generation ground-based detectors could place stringent constraints on the mass of thermal-relic warm dark matter (WDM). Here, we investigate the principal systematic uncertainties affecting this inference. The forecasted bounds vary moderately across plausible source-population models, while statistical uncertainty in reconstructing the source redshift distribution has little effect. An incorrect halo mass function (HMF) can bias the inferred WDM mass, but Bayesian model selection can identify the correct HMF if it is included among the candidate models. Our fiducial mapping from halo masses to lens properties yields optimistic constraints, with two alternative prescriptions from the literature weakening the bounds by up to a factor of $\\sim 1.6$. The bounds also weaken as the minimum halo mass included in the analysis increases. Contamination of the lensed-event catalogue by unlensed event pairs weakens the constraints, but consistent modelling allows the WDM mass to be recovered without appreciable bias. We also investigate WDM-dependent central cores using a nonsingular isothermal lens model. Within this prescription, the cores enhance the distinction between WDM and cold dark matter. We find no appreciable degeneracy between the WDM mass and the cosmological parameters. Overall, our results demonstrate that strongly lensed GWs can provide a robust and complementary probe of small-scale structure and the nature of dark matter, provided uncertainties in the lens population and event classification are properly incorporated.",
+      "authors": [
+        "Souvik Jana",
+        "Koustav N. Maity",
+        "Shasvath J. Kapadia",
+        "Tejaswi Venumadhav",
+        "Parameswaran Ajith"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.829257+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.25924v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25924v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.84,
+        "primary_topic": "宇宙学/膜世界/其他",
+        "secondary_topics": [
+          "经典引力/广义相对论"
+        ],
+        "title_zh": "利用引力波强透镜探测暗物质：系统误差的表征",
+        "abstract_zh": "本文研究强透镜引力波事件用于限制热残余温暗物质质量时的主要系统误差，包括源族模型、源红移分布重建、晕质量函数选择、晕质量到透镜性质的映射、最小晕质量、未透镜事件对污染的建模，以及基于非奇异等温透镜模型的温暗物质中心核。结果表明，在合理纳入透镜族群和事件分类不确定性后，强透镜引力波可对暗物质性质给出稳健且互补的限制，且温暗物质质量与宇宙学参数之间无明显简并。",
+        "one_liner": "系统评估强透镜引力波限制温暗物质质量时的天体物理与建模系统误差，并指出约束总体稳健。",
+        "keywords": [
+          "引力波强透镜",
+          "温暗物质",
+          "晕质量函数",
+          "系统误差",
+          "贝叶斯模型选择"
+        ],
+        "importance": "normal",
+        "relevance": "low",
+        "relevance_reason": "论文主题是引力波强透镜与暗物质宇宙学推断的系统误差，不涉及AdS/CFT、全息字典或量子引力信息问题。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26184v1": {
+      "arxiv_id": "2612.26184",
+      "version": 1,
+      "title": "An Alternative Proof of Bartnik's Cosmological Splitting Conjecture via Busemann Functions and Center Manifolds",
+      "abstract": "We give an alternative proof of Bartnik's cosmological splitting conjecture. A globally hyperbolic spacetime with a compact Cauchy hypersurface and nonnegative timelike Ricci curvature splits isometrically as $(\\mathbb{R}\\times\\Sigma,-dt^2+h_\\Sigma)$ if it is timelike geodesically complete in both time directions. The difficulty in constructing a timelike line is that a limit of maximizing timelike segments may be null. We first obtain a future timelike ray from each point of a minimal terminal indecomposable past set $P$. To determine which of these rays can be extended to the past as a line, we fix a ray generating $P$ and compare its Busemann function $b$ with the joint upper limit $A$ of normalized distances from points receding to the past. We prove that $A-b$ has a finite supremum on $P$ and attains it. To bound the supremum, we compare the two distances on an early Cauchy hypersurface. When the principal eigenvalue of the stability operator of a cut of the horizon vanishes, a center manifold reduction furnishes a foliation on which the divergent terms in the two estimates cancel. To prove attainment, we make a second comparison on a timelike tube through a slightly later cut. If the principal eigenvalue there vanishes, we apply the same reduction to the expansion equation on the tube and construct strict barriers on finite cylinders. The construction allows the squared velocity of the reduced trajectory to vanish to infinite order as a function of position. We give the proof first in four spacetime dimensions, extend it to all dimensions $n\\ge3$, and deduce the two-dimensional case by taking a product with a flat torus.",
+      "authors": [
+        "Rong-Zhen Guo",
+        "Bao-Zong Wang",
+        "Kai Liu"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.829566+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.26184v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26184v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.97,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "通过 Busemann 函数与中心流形对 Bartnik 宇宙学分裂猜想的另一证明",
+        "abstract_zh": "本文给出 Bartnik 宇宙学分裂猜想的另一种证明：若一个全局双曲时空具有紧致 Cauchy 超曲面、非负类时 Ricci 曲率，并在两个时间方向上类时测地完备，则它等距分裂为 (R×Σ, -dt^2+h_Σ)。证明的困难在于，极大化类时线段的极限可能为零测地线。作者首先从极小终端不可分解过去集 P 的每一点得到一条未来类时射线；为判断哪些射线可向过去延拓为类时线，固定生成 P 的一条射线，并将其 Busemann 函数 b 与来自向过去退远点的归一化距离的共同上极限 A 比较。文中证明 A-b 在 P 上有有限上确界并达到该值，并通过在早期 Cauchy 超曲面上比较两个距离来界定上确界。当视界截面的稳定性算子的主特征值消失时，中心流形约化给出一个叶状结构，使两个估计中的发散项相消。为证明达到性，作者在穿过稍晚截面的类时管上作第二次比较；若该处主特征值消失，则对管上的膨胀方程应用同样约化，并在有限柱面上构造严格障碍。该构造允许约化轨迹的速度平方作为位置函数无穷阶消失。证明先在四维时空给出，再推广到所有 n≥3 维，并通过与平坦环面作乘积得到二维情形。",
+        "one_liner": "本文用 Busemann 函数、中心流形约化和障碍构造，给出了 Bartnik 宇宙学分裂猜想的另一种数学证明。",
+        "keywords": [
+          "Bartnik 分裂猜想",
+          "全局双曲时空",
+          "类时测地完备",
+          "Busemann 函数",
+          "中心流形约化",
+          "Cauchy 超曲面",
+          "经典广义相对论"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于纯经典广义相对论与时空全局结构研究，直接对应“经典引力/广义相对论”重点标签；与全息、量子引力、黑洞信息及其他全息凝聚态支线无直接关联。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26506v1": {
+      "arxiv_id": "2612.26506",
+      "version": 1,
+      "title": "Einstein pressure from first law of thermodynamics without specifying horizons",
+      "abstract": "In the context of relativistic gravitational theories, it is popularly believed that the definition of thermodynamical quantities requires the existence of an \"horizon\", which is a boundary in spacetime satisfying prescribed conditions. Without specifying any horizon, we will show in this paper that the pressure entering the Einstein equations can be derived from the first law of thermodynamics by identifying the internal energy with the Hawking mass. We will explicitly demonstrate our claim in the four explicit cases of a homogeneous and isotropic universe, of static and spherically symmetric black holes, and of the Lema\\^itre-Tolman-Bondi and McVittie (or Einstein-Strauss) spacetimes. The last case will allow us to study the relationship between the Clausius law and Bondi mass loss(gain) formula. Our procedure does not rely on either the notion of horizons or the existence of Killing Vector Fields. Our procedure and result fully comply with the general covariance of General Relativity and with the Copernican principle in homogeneous and isotropic cosmology.",
+      "authors": [
+        "Daniele Gregoris",
+        "She-Sheng Xue"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.829613+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.26506v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26506v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.96,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "黑洞/量子引力/信息",
+          "相变/气泡成核/引力热力学"
+        ],
+        "title_zh": "不指定视界时由热力学第一定律导出 Einstein 压力",
+        "abstract_zh": "在相对论性引力理论中，人们通常认为热力学量的定义需要存在满足特定条件的时空边界——视界。本文不指定任何视界，通过将内能等同于 Hawking 质量，从热力学第一定律导出进入 Einstein 方程的压力。作者在均匀各向同性宇宙、静态球对称黑洞、Lemaître–Tolman–Bondi 时空以及 McVittie（或 Einstein–Strauss）时空四个具体情形中展示该主张；最后一个情形用于研究 Clausius 定律与 Bondi 质量损失（增益）公式之间的关系。该方法不依赖视界概念或 Killing 矢量场的存在，并与广义相对论的一般协变性及均匀各向同性宇宙学中的 Copernican 原理相一致。",
+        "one_liner": "通过将内能取为 Hawking 质量，在无需指定视界和 Killing 矢量的情况下，从热力学第一定律导出 Einstein 方程中的压力，并在多个经典时空中验证。",
+        "keywords": [
+          "广义相对论",
+          "热力学第一定律",
+          "Hawking质量",
+          "Einstein方程",
+          "Bondi质量",
+          "Clausius定律",
+          "无视野界",
+          "一般协变性"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文直接讨论广义相对论中的引力热力学与 Einstein 方程压力定义，属于经典引力/广义相对论支线；不涉及全息对偶或量子引力。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26593v1": {
+      "arxiv_id": "2612.26593",
+      "version": 1,
+      "title": "Eccentric memories: a waveform model for the $(\\ell=2,m=0)$ mode of eccentric binary black holes",
+      "abstract": "We present IMRPhenomTEHM_20, a phenomenological model for the $(\\ell=2,m=0)$ spin-weighted spherical harmonic mode of the gravitational wave signal from eccentric binary black holes with nonprecessing spins, including both its quasinormal-mode ringdown and the displacement (or DC) memory. It extends the eccentric time domain model IMRPhenomTEHM, with the $(\\ell,|m|)=\\{(2,2),(2,1),(3,3),(4,4),(5,5)\\}$ multipoles, and we present optimized implementations, with time domain multibanding in all multipoles, of both IMRPhenomTEHM and its quasicircular counterpart IMRPhenomTHM. We add the instantaneous, tail and oscillatory memory eccentric post-Newtonian corrections to the $(2,0)$ mode of IMRPhenomTHM_20, calibrated to quasi-circular numerical relativity simulations, and compute the DC memory from the eccentric modes through the Bondi-Metzner-Sachs balance laws. Against 186 public numerical relativity simulations from the Simulating eXtreme Spacetimes catalog with initial eccentricities up to $\\sim0.8$, its median $(2,0)$ mode mismatches are below $0.5\\%$ for $20$-$200\\,M_\\odot$, and the $(2,0)$ mode adds at most $\\sim20\\%$ to the cost of the optimized waveform. We perform Bayesian parameter estimation on zero-noise injections of model and numerical relativity waveforms to assess the accuracy and impact of the $(2,0)$ mode on eccentric signals. We also analyze three GWTC-4.0 eccentric candidates, GW230712_090405, GW231123_135430 and GW231224_024321, and find no evidence for the $(2,0)$ mode, nor decisive evidence for eccentricity. Its accuracy and efficiency make IMRPhenomTEHM_20 suited to large-catalog analyses and to searches for memory in eccentric binaries.",
+      "authors": [
+        "Maria Rossell\\'o-Sastre",
+        "Antoni Ramos-Buades",
+        "Sascha Husa"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.IM"
+      ],
+      "updated": "2026-12-17T05:37:30.829658+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.26593v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26593v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.98,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "偏心记忆：偏心双黑洞（ℓ=2,m=0）模的波形模型",
+        "abstract_zh": "本文提出 IMRPhenomTEHM_20，这是针对具有非进动自旋的偏心双黑洞引力波信号中 (ℓ=2,m=0) 自旋加权球谐模的现象学模型，包含准正规模衰减和位移（DC）记忆。它扩展了包含 (ℓ,|m|)={(2,2),(2,1),(3,3),(4,4),(5,5)} 多极的偏心时域模型 IMRPhenomTEHM，并给出了 IMRPhenomTEHM 及其准圆对应模型 IMRPhenomTHM 在所有多极中采用时域多带（multibanding）的优化实现。作者向 IMRPhenomTHM_20 的 (2,0) 模加入瞬时、尾部和振荡记忆的偏心后牛顿修正，并用准圆数值相对论模拟校准，同时通过 Bondi-Metzner-Sachs 平衡律由偏心模计算 DC 记忆。与 Simulating eXtreme Spacetimes 目录中 186 个公开数值相对论模拟（初始偏心率可达约 0.8）比较，在 20–200 太阳质量范围内 (2,0) 模的中位失配低于 0.5%，且 (2,0) 模至多使优化波形成本增加约 20%。作者对模型和数值相对论波形的零噪声注入进行贝叶斯参数估计，以评估 (2,0) 模对偏心信号的准确性和影响；还分析了三个 GWTC-4.0 偏心候选事件 GW230712_090405、GW231123_135430 和 GW231224_024321，未发现 (2,0) 模的证据，也未发现偏心率的确凿证据。其精度和效率使 IMRPhenomTEHM_20 适用于大规模目录分析及偏心双星记忆搜索。",
+        "one_liner": "提出并验证了包含准正规模衰减与位移记忆的偏心双黑洞 (2,0) 引力波模现象学波形模型。",
+        "keywords": [
+          "偏心双黑洞",
+          "引力波波形模型",
+          "(2,0)模",
+          "位移记忆",
+          "准正规模",
+          "数值相对论",
+          "贝叶斯参数估计"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文直接研究广义相对论框架下的双黑洞引力波波形、数值相对论校准、准正规模衰减和引力波记忆，属于用户重点关注的经典引力/广义相对论支线。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26662v1": {
+      "arxiv_id": "2612.26662",
+      "version": 1,
+      "title": "Overtone excitation and ringdown of dyonic axion black holes",
+      "abstract": "We study quasinormal mode (QNM) excitation and gravitational radiation from static dyonic black holes in Einstein-Maxwell-axion theory with a massless axion. We compute the frequencies and complex excitation coefficients of the fundamental mode and first two overtones in all five quadrupolar families. For prescribed initial data, the residues of the retarded Green function determine the QNM amplitudes and phases without waveform fitting. For a Gaussian pulse in the initial axion velocity, we fix the charge-to-mass ratio at $Q/M=0.6$ and the dimensionless axion-photon coupling at $\\bar g=5$. At magnetic fraction $\\eta=0.4$, we compare the reconstructed early ringdown at a finite radius with direct time evolution. Adding both overtones reduces the joint relative error from $14.88\\%$ to $1.24\\%$ for the two gravitational master fields and from $15.38\\%$ to $1.31\\%$ for the two metric amplitudes. The improvement depends on the time window and pulse profile. Over the same retarded-time interval, the reconstructed gravitational energy at future null infinity is $0.63\\%$ below our reference time-domain estimate. Destructive interference reduces this energy to about one fifth of the sum of the individual mode energies. The axion pulse excites even-parity gravitational radiation only when both electric and magnetic charges are present. Near the purely electric limit, the even-parity waveform scales linearly with $\\eta$ and its energy scales quadratically, as confirmed by time-domain evolutions. For the prompt response and ringdown combined, increasing the magnetic fraction can shift the dominant contribution to the gravitational-wave energy from odd to even parity while changing the total energy only slightly.",
+      "authors": [
+        "Jialun Zhao",
+        "Antonio De Felice",
+        "Shinji Tsujikawa"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.829852+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.26662v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26662v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.96,
+        "primary_topic": "非平衡/热化/输运/混沌/QNM",
+        "secondary_topics": [
+          "经典引力/广义相对论"
+        ],
+        "title_zh": "双荷轴子黑洞的泛音激发与铃宕",
+        "abstract_zh": "本文研究爱因斯坦-麦克斯韦-轴子理论中静态双荷黑洞的准正规模激发与引力辐射，轴子无质量。作者计算了五个四极家族中基模及前两个泛音的频率与复激发系数；对给定初始数据，用推迟格林函数留数确定QNM振幅和相位，无需拟合波形。以初始轴子速度的高斯脉冲为例，固定Q/M=0.6、无量纲轴子-光子耦合\\bar g=5，并在磁荷比例η=0.4时，将有限半径处重构的早期铃宕与直接时间演化比较。加入两个泛音后，两个引力主场的联合相对误差从14.88%降至1.24%，两个度规振幅的误差从15.38%降至1.31%；改进依赖于时间窗口和脉冲轮廓。在同一推迟时间区间内，未来零无穷处重构的引力能量比参考时域估计低0.63%。相消干涉使该能量约为各模能量之和的五分之一。轴子脉冲仅在同时存在电场荷与磁场荷时激发出偶宇称引力辐射；在纯电极限附近，偶宇称波形随η线性标度，能量随η平方标度，并由时域演化确认。对于瞬时响应与铃宕之和，增加磁荷比例可将引力波能量的主导贡献从奇宇称移到偶宇称，而总能量仅略有变化。",
+        "one_liner": "计算双荷轴子黑洞QNM基模与泛音的激发系数，并表明加入前两个泛音可显著改进早期铃宕重构，且磁荷比例可改变奇偶宇称引力波能量的主导贡献。",
+        "keywords": [
+          "准正规模",
+          "泛音激发",
+          "铃宕",
+          "双荷黑洞",
+          "轴子",
+          "爱因斯坦-麦克斯韦-轴子理论",
+          "引力辐射",
+          "奇偶宇称"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文直接研究黑洞准正规模、泛音激发和铃宕重构，属于用户重点标签中的“QNM与非线性演化”和“经典引力/广义相对论”支线。",
+        "focus_tags": [
+          "QNM与非线性演化",
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26755v1": {
+      "arxiv_id": "2612.26755",
+      "version": 1,
+      "title": "LISA time-frequency response for extreme-mass ratio inspirals",
+      "abstract": "Extreme-mass-ratio inspirals (EMRIs), the capture orbits of stellar-mass compact objects by massive black holes in galactic nuclei, are some of the most intriguing sources for space-based gravitational-wave detectors like LISA. Their astrophysical characteristics could be measured with unmatched precision, providing a powerful probe of galactic environments and enabling strong tests of general relativity. However, due to the complexity of the signal and the large parameter space, their detection and characterisation present a major challenge for astrophysicists. In particular, the computational expense of producing realistic EMRI waveforms with multiple harmonic modes is a major roadblock for Bayesian parameter estimation. To accelerate the likelihood by leveraging the sparsity of EMRI signals in the time-frequency plane, we develop a combined time-frequency representation of both the EMRI waveform and the LISA time-delay interferometry (TDI) response, and implement it in the open-source Python package \\texttt{tfwaves}. It approximates the fiducial short-time Fourier transform (STFT) of a time-domain model by using only the amplitude and phase trajectories of the waveform, evaluating the STFT of each harmonic analytically, and applying the response only to the time-frequency pixels occupied by the retained harmonics. We apply this formalism to the eight EMRI sources of the Mojito Light simulated dataset, and demonstrate its accuracy by showing that Bayesian inference recovers the intrinsic parameters and sky positions of all eight sources, with the residual model error appearing mainly in the luminosity distance. The overall computational cost of our approximation grows linearly with the number of retained harmonics and analysis windows, plus a small fixed overhead from obtaining the EMRI waveform trajectories. One template typically costs a fraction of a second on a single CPU core.",
+      "authors": [
+        "Saptarshi Ghosh",
+        "Ga\\\"el Servignat",
+        "Quentin Baghi",
+        "Alvin J. K. Chua"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "updated": "2026-12-17T05:37:30.829932+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.26755v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26755v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.95,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "LISA 对极端质量比旋近的时频响应",
+        "abstract_zh": "极端质量比旋近（EMRI）是恒星级致密天体被星系核中的大质量黑洞俘获形成的轨道，是 LISA 等空间引力波探测器最引人注目的源之一。其天体物理特征可以被以前所未有的精度测量，从而为星系环境提供有力探针，并实现对广义相对论的强检验。然而，由于信号复杂且参数空间巨大，EMRI 的探测与表征对天体物理学家而言仍是重大挑战。特别是，生成包含多个谐波模的真实 EMRI 波形所需的高计算成本，是贝叶斯参数估计的主要障碍。为利用 EMRI 信号在时频平面上的稀疏性来加速似然计算，我们构建了 EMRI 波形与 LISA 时间延迟干涉（TDI）响应的联合时频表示，并将其实现于开源 Python 包 tfwaves 中。该方法仅利用波形的振幅和相位轨迹，解析计算每个谐波的短时傅里叶变换（STFT），并仅对保留谐波所占用的时频像素施加响应，从而近似时域模型的基准 STFT。我们将该形式应用于 Mojito Light 模拟数据集中的八个 EMRI 源，并通过展示贝叶斯推断能够恢复全部八个源的内禀参数和天空位置来证明其准确性，残差模型误差主要体现在光度距离上。我们近似方法的总体计算成本随保留谐波数和分析窗口数线性增长，另有获取 EMRI 波形轨迹带来的少量固定开销。单个模板在单 CPU 核上通常只需不到一秒。",
+        "one_liner": "提出一种利用 EMRI 信号时频稀疏性的 LISA TDI 响应近似方法，并在开源包 tfwaves 中实现，可显著加速贝叶斯参数估计。",
+        "keywords": [
+          "极端质量比旋近",
+          "LISA",
+          "时频分析",
+          "时间延迟干涉",
+          "贝叶斯推断",
+          "引力波波形",
+          "广义相对论检验"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典引力与引力波数据/波形建模，涉及 LISA 对 EMRIs 的响应和广义相对论检验，契合“经典引力/广义相对论”支线；但不涉及全息、量子引力或用户列出的其他全息研究方向。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26925v1": {
+      "arxiv_id": "2612.26925",
+      "version": 1,
+      "title": "Higher-order effects in the dynamics of hierarchical triple systems. IV. Quadrupole-post-Newtonian Cross Terms",
+      "abstract": "We analyze the effects of general relativity on the secular dynamics of hierarchical triple systems, taking into account relativistic three-body terms in the post-Newtonian equations of motion, called ``cross terms''. We then apply the ``two-timescale'' method to the Lagrange planetary equations for the evolution of osculating orbit elements of the inner and outer orbits. At first order in perturbation theory, each orbit element is assigned its zeroth order average value, and the equations are averaged over the orbital timescales to obtain the secular change in each averaged orbit element over the perturbative timescale. This leads to the familiar post-Newtonian pericenter advances of the two orbits, the Newtonian multipolar secular variations in the elements, plus the orbit average of the cross-terms in the equations of motion. We also go to second order in perturbation theory, in which the periodic, purely post-Newtonian variations in the elements are plugged into the multipolar terms, and the periodic multipolar variations in the elements are plugged into the PN terms, and the orbit averages carried out again. We also include PN and multipolar effects on the relation between time and the orbital phases in which the orbital equations are expressed. Combining these various contributions leads to five distinct cross-term effects, each with a different amplitude dependent on the masses of the bodies and on the semimajor axes of the two orbits. This paper is intended as a corrective to our 2014 publication, which used a crude (and rather flawed) method for incorporating the PN cross-term effects. We compare our results with those of recent publications on this topic, and also discuss the implications of these five contributions for the perihelion advance of Mercury.",
+      "authors": [
+        "Cliffford M. Will"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "updated": "2026-12-17T05:37:30.829978+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.26925v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26925v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.98,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "层级三体系统动力学中的高阶效应 IV：四极-后牛顿交叉项",
+        "abstract_zh": "本文分析广义相对论对层级三体系统长期动力学的影响，并考虑后牛顿运动方程中的相对论三体项，即“交叉项”。我们将“双时间尺度”方法应用于内、外轨道密切轨道根数演化的拉格朗日行星方程。在一阶微扰论中，将每个轨道根数取为零阶平均值，并对轨道时间尺度进行平均，以得到微扰时间尺度上的长期变化。这给出两个轨道熟悉的后牛顿近心点进动、牛顿多极长期变化，以及运动方程中交叉项的轨道平均。我们还推进到二阶微扰论：将周期性的纯后牛顿根数变化代入多极项，将周期性的多极根数变化代入后牛顿项，并再次进行轨道平均。同时考虑后牛顿与多极效应对时间与轨道相位关系的影响。综合这些贡献可得到五种不同的交叉项效应，其振幅分别依赖于天体质量和两个轨道的半长轴。本文旨在修正作者2014年发表的工作，该工作使用了粗糙且有缺陷的方法处理后牛顿交叉项效应。我们将结果与近期相关论文比较，并讨论这五种贡献对水星近日点进动的意义。",
+        "one_liner": "用双时间尺度微扰方法重新计算层级三体系统中后牛顿三体交叉项对长期轨道动力学的影响，并讨论其对水星近日点进动的含义。",
+        "keywords": [
+          "层级三体系统",
+          "后牛顿近似",
+          "交叉项",
+          "长期动力学",
+          "双时间尺度方法",
+          "近日点进动",
+          "水星进动",
+          "经典引力"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "论文属于经典广义相对论与后牛顿天体力学，涉及层级三体长期动力学和水星近日点进动，匹配“经典引力/广义相对论”重点支线；但不涉及全息、黑洞量子信息、QNM或非平衡输运等主要全息/量子引力方向。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26957v1": {
+      "arxiv_id": "2612.26957",
+      "version": 1,
+      "title": "Filtering the action: a variational approach to relativistic turbulence",
+      "abstract": "Relativistic fluid simulations of astrophysical sources, including binary neutron star mergers, struggle to capture the turbulent length scales. Effective models such as Large Eddy Simulation closures are therefore required. The systematic errors on inferred physical parameters induced by such closures are difficult to quantify, particularly due to coordinate gauge effects. We present an approach where effective models can be constructed at the level of the action. This allows for better understanding of the induced systematic errors. It also allows for the selection of an optimal effective model.",
+      "authors": [
+        "T. Celora",
+        "I. Hawke",
+        "N. Andersson"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE",
+        "physics.flu-dyn"
+      ],
+      "updated": "2026-12-17T05:37:30.830026+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.26957v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26957v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.93,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "非平衡/热化/输运/混沌/QNM"
+        ],
+        "title_zh": "过滤作用量：相对论湍流的一种变分方法",
+        "abstract_zh": "天体物理源（包括双中子星并合）的相对论性流体模拟难以解析湍流尺度，因此需要大涡模拟闭合等有效模型。此类闭合所导致的推断物理参数的系统误差难以量化，尤其受到坐标规范效应影响。我们提出一种在作用量层面构造有效模型的方法。这有助于更好理解诱导的系统误差，也允许选择最优有效模型。",
+        "one_liner": "提出在作用量层面构造相对论湍流的有效模型，以量化大涡模拟闭合的系统误差并选择最优闭合。",
+        "keywords": [
+          "相对论湍流",
+          "大涡模拟",
+          "有效作用量",
+          "变分方法",
+          "双中子星并合",
+          "规范效应",
+          "有效模型",
+          "系统误差"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "论文研究相对论流体模拟与双中子星并合背景下的有效模型构造，直接属于经典引力/广义相对论范畴，匹配用户重点标签中的经典引力支线。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26995v1": {
+      "arxiv_id": "2612.26995",
+      "version": 1,
+      "title": "New hardware-accelerated and accurate waveform approximants for fast gravitational wave parameter estimation",
+      "abstract": "With the ever-increasing number of detections made by gravitational wave observatories, the improvement of detector sensitivity and the refinement of theoretical models, the computational cost of gravitational wave data analysis grows rapidly. To address this issue, we present the GPU-compatible JAX implementation of several state-of-the-art gravitational waveform models in the ripple library. This includes the first GPU-compatible and autodifferentiable implementation of IMRPhenomXPHM as well as the most recent phenomenological extension for matter effects, Phenom_NRTidalv3. We show that the waveform implementations in ripple are consistent with their original LAL versions to machine precision in most cases, with the outliers being explained by algorithmic instabilities or the use of autodifferentiation. We obtain an $\\mathcal{O}(10^2) - \\mathcal{O}(10^3)$ acceleration over single-core CPU-based models when generating $10^6$ waveforms and can analyse GW170817 in $\\sim 1.5$ hours with IMRPhenomXP_NRTidalv3 in conjunction with the Jim package, roughly $5\\times$ faster than bilby-dynesty on 32 CPU cores. The accurate GPU-compatible implementation of the latest phenomenological waveforms provides a reliable baseline for future gravitational wave data analysis where scalability will be paramount.",
+      "authors": [
+        "Robin Chan",
+        "Harsh Narola",
+        "Thomas C. K. Ng",
+        "Thomas C. K. Ng",
+        "Thibeau Wouters",
+        "Leonardo Ricca",
+        "Samson H. W. Leong",
+        "Metha Prathaban",
+        "James Alvey",
+        "Fabian Gittins",
+        "Chris Van Den Broeck",
+        "Bruno Bertrand",
+        "Archisman Ghosh",
+        "Justin Janquart"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.830071+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.26995v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26995v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.95,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "面向快速引力波参数估计的新型硬件加速且精确的波形近似模型",
+        "abstract_zh": "随着引力波观测探测数量不断增加、探测器灵敏度提高以及理论模型不断完善，引力波数据分析的计算成本迅速增长。为解决这一问题，我们在 ripple 库中给出了若干最先进引力波形模型的 GPU 兼容 JAX 实现，包括首个 GPU 兼容且可自动微分的 IMRPhenomXPHM 实现，以及最新的物质效应唯象扩展 Phenom_NRTidalv3。我们表明，ripple 中的波形实现大多数情况下与原始 LAL 版本在机器精度上一致，例外可由算法不稳定性或自动微分的使用解释。在生成 10^6 个波形时，相比单核 CPU 模型，我们获得了 O(10^2) 至 O(10^3) 的加速；并且可结合 Jim 包使用 IMRPhenomXP_NRTidalv3 在约 1.5 小时内分析 GW170817，比 32 核 CPU 上的 bilby-dynesty 快约 5 倍。最新唯象波形的精确 GPU 兼容实现为未来可扩展性至关重要的引力波数据分析提供了可靠基线。",
+        "one_liner": "在 ripple 库中实现 GPU 兼容且可自动微分的引力波波形近似模型，大幅加速参数估计并与 LAL 版本保持精度一致。",
+        "keywords": [
+          "引力波",
+          "波形近似",
+          "参数估计",
+          "GPU加速",
+          "JAX",
+          "IMRPhenomXPHM",
+          "Phenom_NRTidalv3",
+          "GW170817"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "该文属于经典引力/广义相对论中的引力波数据分析与波形建模，涉及用户标记的经典引力支线，但不涉及全息、量子引力或黑洞信息理论。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.25616v1": {
+      "arxiv_id": "2612.25616",
+      "version": 1,
+      "title": "SPEC. I. Spectroscopic PEriod Change of J0651+2844, a Method for LISA Binaries",
+      "abstract": "Galactic double white dwarf binaries are expected to be the most prolific source class for the Laser Interferometer Space Antenna (LISA) gravitational wave observatory. Unfortunately, most detached white dwarf binaries will appear as constant frequency sources to LISA, and are inclined such that optical eclipse timing is not possible. Here, we present time-series spectroscopy for the P=765 s double white dwarf binary J0651+2844 obtained over a 15 yr time baseline. We measure the phase of its radial velocity curve at different epochs, and then perform a global fit to the unbinned radial velocities to find $\\dot{P}=(-9.20 \\pm0.06)\\times10^{-12}$ s/s. The 50-fold improvement over previous eclipse timing comes from the time baseline. This result demonstrates that optical spectroscopy can measure frequency change for non-eclipsing LISA white dwarf binaries, the most common multi-messenger laboratory of the future.",
+      "authors": [
+        "Warren R. Brown (SAO)",
+        "Shantanusinh Parmar (Cornell)",
+        "Mukremin Kilic (OU)"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.830584+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.25616v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25616v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.96,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "SPEC I：J0651+2844的光谱周期变化——一种LISA双星方法",
+        "abstract_zh": "银河系双白矮星预计是LISA引力波天文台最丰富的源类。然而，大多数分离双白矮星在LISA看来是恒定频率源，且其倾角使光学食定时无法进行。本文给出了对周期P=765 s的双白矮星J0651+2844跨越15年基线的时间序列光谱。我们测量其径向速度曲线在不同历元的相位，并对未分箱径向速度进行全局拟合，得到周期变化率dot P=(-9.20±0.06)×10^-12 s/s。相比先前的食定时测量，50倍的改进来自时间基线。该结果表明，光学光谱可以测量非食LISA白矮星双星的频率变化，这是未来最常见的多信使实验室。",
+        "one_liner": "利用15年光谱监测测量J0651+2844的周期变化，证明光谱可用于非食LISA双白矮星的频率变化测量。",
+        "keywords": [
+          "双白矮星",
+          "LISA",
+          "引力波源",
+          "径向速度",
+          "周期变化",
+          "光谱观测"
+        ],
+        "importance": "low",
+        "relevance": "low",
+        "relevance_reason": "该文是LISA双白矮星引力波源的观测天体物理与周期变化测量，不涉及全息、AdS/CFT、量子引力或量子信息。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.25943v1": {
+      "arxiv_id": "2612.25943",
+      "version": 1,
+      "title": "Underground Experiments for High-Frequency Gravitational Waves",
+      "abstract": "Gravitational waves (GWs) traversing a static electric field convert into photons of the same frequency with an amplitude governed directly by the spatial Fourier transform of the charge distribution, removing the need for external magnets. We establish a unified formalism for this charge-driven conversion, deriving both the elastic cross section for screened spherical atoms and the sky-averaged angular power spectrum of a fixed electric dipole. Applying a uniform profile-likelihood and background-free counting analysis to three underground rare-event experiments (XENONnT SR0, PandaX-4T, and an LNGS HPGe spectrometer), we obtain continuous, full-sky ($4\\pi$) coverage across more than three decades in frequency ($3.6\\times10^{17}$ to $9.2\\times10^{20}$ Hz, $1$ to $3800$ keV), setting 90% C.L. characteristic-strain limits down to $2.86\\times10^{-27}$, $6.27\\times10^{-28}$, and $1.11\\times10^{-26}$, respectively. Beyond the keV-to-MeV atomic regime, we show that coherent, rotatable arrays of aligned dipoles and periodically structured targets open a broadband, directional path into largely uncharted MHz-to-THz spectral gaps where conventional interferometers and resonant cavities lose sensitivity.",
+      "authors": [
+        "Nicola Bortolotti",
+        "Catalina Curceanu",
+        "Jinglong Liu",
+        "Antonino Marciano",
+        "Kristian Piscicchia"
+      ],
+      "categories": [
+        "hep-ph",
+        "gr-qc",
+        "hep-ex"
+      ],
+      "updated": "2026-12-17T05:37:30.830815+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.25943v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25943v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.78,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "高频引力波的地下实验探测",
+        "abstract_zh": "引力波穿过静态电场时会转化为同频率光子，其振幅由电荷分布的空间傅里叶变换直接决定，因此无需外部磁体。我们建立了这种电荷驱动转化的统一形式，推导了屏蔽球形原子的弹性截面以及固定电偶极子的全天平均角功率谱。对三个地下稀有事件实验（XENONnT SR0、PandaX-4T 和 LNGS HPGe 谱仪）应用统一的轮廓似然与无本底计数分析，在超过三个数量级的频率范围（3.6×10^17 至 9.2×10^20 Hz，1 至 3800 keV）内获得连续的全天（4π）覆盖，并分别给出 90% C.L. 的特征应变上限 2.86×10^-27、6.27×10^-28 和 1.11×10^-26。除 keV 到 MeV 的原子区间外，我们表明相干、可旋转的对齐偶极子阵列和周期结构靶可提供宽带、定向的路径，进入尚未充分探索的 MHz 到 THz 光谱空隙，而传统干涉仪和共振腔在这些频段失去灵敏度。",
+        "one_liner": "论文建立静态电场中高频引力波转光子的电荷驱动形式，并用地下稀有事件实验给出全天高频引力波特征应变上限。",
+        "keywords": [
+          "高频引力波",
+          "引力波探测",
+          "引力波-光子转化",
+          "电荷分布傅里叶变换",
+          "地下稀有事件实验",
+          "特征应变上限"
+        ],
+        "importance": "normal",
+        "relevance": "low",
+        "relevance_reason": "主题为高频引力波的地下实验探测与引力波-光子转化唯象，不涉及 AdS/CFT、全息或量子引力；虽涉及引力波，但不属于全息重点支线。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.26964v1": {
+      "arxiv_id": "2612.26964",
+      "version": 1,
+      "title": "Long, high-accuracy SpEC waveforms for black hole-neutron star binaries across mass ratio and tidal deformability",
+      "abstract": "Black hole-neutron star (BHNS) mergers probe strong-field gravity, dense nuclear matter, and the transition between purely gravitational-wave sources and multimessenger systems. Accurate waveform models remain limited by sparse numerical-relativity coverage of the BHNS parameter space with simulations sufficiently long and accurate to capture tidal effects and disruption through late inspiral and merger. We address part of this gap with fifteen new BHNS simulations performed with the Spectral Einstein Code (SpEC). The simulations target non-spinning, non-eccentric BHNS systems in and around the tidal-disruption regime, spanning mass ratios $q=2.5$ to $5.0$ and neutron star tidal deformabilities $\\Lambda_2=505$ to $2552$, with a fixed spectral gamma-law equation of state. We extract gravitational-wave strain using the Regge-Wheeler-Zerilli formalism and extrapolate the waveforms to future null infinity. We quantify the dominant numerical uncertainties, including finite-resolution and extrapolation errors and a conservative estimate of the phase error from mass loss through the outer boundary. For the multiresolution configurations, the estimated phase uncertainty is typically below $0.1$ rad during inspiral and remains below approximately $0.4$ rad near merger for the dominant $(2,2)$ mode. We compare the numerical waveforms to four semi-analytical models: IMRPhenomNSBH, IMRPhenomPv2_NRTidalv2, SEOBNRv4_ROM_NRTidalv2_NSBH, and TEOBResumS-Dal\\'i. In the dominant-mode comparison across the non-spinning BHNS parameter space studied here, IMRPhenomNSBH gives the most consistent agreement, while the other models show larger residuals near merger, where tidal effects become important. These results provide new benchmarks for assessing BHNS waveform models and contribute a publicly available set of numerical waveforms for future model calibration, validation, and surrogate construction.",
+      "authors": [
+        "Tia Martineau",
+        "Francois Foucart",
+        "Adhrit Ravichandran",
+        "Vijay Varma",
+        "Scott E. Field",
+        "Mark A. Scheel",
+        "Matthew D. Duez",
+        "Lawrence E. Kidder",
+        "Harald P. Pfeiffer"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.831243+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.26964v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26964v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.96,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "跨质量比与潮汐形变度的高精度长时标 SpEC 黑洞-中子星双星波形",
+        "abstract_zh": "黑洞-中子星并合检验强场引力、致密核物质以及纯引力波源与多信使系统之间的过渡。精确波形模型仍受限于 BHNS 参数空间中数值相对论覆盖稀疏，尤其是缺乏足够长且精确、能刻画潮汐效应和瓦解直至旋近末期与并合的模拟。本文用谱爱因斯坦代码 SpEC 完成 15 个新的 BHNS 模拟，针对无自旋、非偏心系统，覆盖潮汐瓦解区附近的质量比 q=2.5–5.0 和中子星潮汐形变度 Λ2=505–2552，并采用固定谱 gamma 律状态方程。通过 Regge-Wheeler-Zerilli 形式提取引力波应变，并将波形外推到未来零无穷。我们量化主要数值不确定度，包括有限分辨率与外推误差，以及对穿过外边界质量损失所致相位误差的保守估计。对多分辨率配置，旋近阶段估计相位不确定度通常低于 0.1 rad，并合附近主导 (2,2) 模仍低于约 0.4 rad。我们将数值波形与 IMRPhenomNSBH、IMRPhenomPv2_NRTidalv2、SEOBNRv4_ROM_NRTidalv2_NSBH 和 TEOBResumS-Dalí 四个半解析模型比较。在所研究的无自旋 BHNS 参数空间的主导模比较中，IMRPhenomNSBH 一致性最好，而其他模型在并合附近潮汐效应重要时残差更大。这些结果为评估 BHNS 波形模型提供新基准，并提供可公开获取的数值波形用于未来模型校准、验证和代理模型构建。",
+        "one_liner": "用 SpEC 生成长时标高精度黑洞-中子星数值相对论波形，量化误差并与四个半解析波形模型比较。",
+        "keywords": [
+          "黑洞-中子星双星",
+          "数值相对论",
+          "引力波波形",
+          "潮汐形变度",
+          "SpEC",
+          "Regge-Wheeler-Zerilli",
+          "波形模型比较",
+          "BHNS"
+        ],
+        "importance": "normal",
+        "relevance": "high",
+        "relevance_reason": "该文直接属于经典引力/广义相对论支线，研究黑洞-中子星双星的数值相对论波形、潮汐瓦解和模型比较，与重点标签“经典引力/广义相对论”高度相关。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.27030v1": {
+      "arxiv_id": "2612.27030",
+      "version": 1,
+      "title": "A three-dimensional atlas of the binary black hole population after GWTC-5",
+      "abstract": "It is very likely that two or more distinct formation channels contribute to the merging binary black hole (BBH) population observed in gravitational waves (GWs). Estimating the relative contributions and properties of each channel is challenging, due to high uncertainties and possible overlaps between channels in the observable parameter space. We show a multi-dimensional BBH merger distribution deduced from GWTC-5 observations without restrictive model assumptions, to aid in disentangling such \"subpopulations\" and quantifying overall trends and correlations. Population inference is fundamentally limited by the detection count and uncertainties in binary properties: our adaptive KDE-based analysis provides intuitive control of the associated bias-variance tradeoff. We provide a 3D \"treasure map\" over binary masses and effective inspiral spin $\\chi_{\\rm eff}$ for locating population elements with specific mass ratio or spin properties. We find mass features broadly in agreement with many parameterized and weakly-modeled analyses, but also an emerging unequal-mass overdensity towards $(m_1, m_2) \\simeq (30, 10)\\,M_\\odot$. BBH within the $\\sim 10\\,M_\\odot$ global maximum feature show apparent correlations between primary mass, mass ratio $q$ and $\\chi_{\\rm eff}$. The overall $\\chi_{\\rm eff}$ distribution has a sub-dominant positive component in addition to a near-Gaussian bulk centered close to 0. The spin distribution is consistent with isotropic tilts, except in the $\\sim 10\\,M_\\odot$ peak which prefers orbital alignment. We find significant variations in the width of the $\\chi_{\\rm eff}$ distribution over component masses, consistent with a nontrivial contribution from hierarchical mergers. We also provide sets of reweighted parameter samples derived from the inferred population distribution.",
+      "authors": [
+        "Thomas Dent",
+        "Jam Sadiq",
+        "Ana Lorenzo-Medina",
+        "Juan Calderon Bustillo",
+        "Andrew Lundgren"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.831554+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.27030v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27030v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.93,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "宇宙学/膜世界/其他"
+        ],
+        "title_zh": "GWTC-5 后双黑洞族群的三维图谱",
+        "abstract_zh": "在引力波观测到的合并双黑洞族群中，很可能有两个或多个不同的形成通道。由于观测参数空间不确定性高且通道之间可能重叠，估计各通道的相对贡献和性质颇具挑战。本文展示了一个从 GWTC-5 观测推断出的多维双黑洞合并分布，不依赖强约束性的模型假设，以帮助区分这些“子族群”并量化总体趋势与相关性。族群推断从根本上受探测数量及双星性质不确定性的限制；我们基于自适应 KDE 的分析可直观控制相应的偏差—方差权衡。我们给出了覆盖双星质量与有效旋进自旋 χ_eff 的三维“藏宝图”，用于定位具有特定质量比或自旋性质的族群元素。我们发现质量特征与许多参数化和弱模型化分析大体一致，但也出现一个朝向 (m1, m2) ≃ (30, 10) M⊙ 的不等质量过密区。位于约 10 M⊙ 全局最大特征内的双黑洞显示主质量、质量比 q 与 χ_eff 之间表观相关。总体 χ_eff 分布在接近 0 的高斯主体之外还有一个次主导的正分量。自旋分布与各向同性倾角一致，但约 10 M⊙ 峰值偏好轨道对齐。我们发现 χ_eff 分布宽度随分量质量显著变化，这与等级合并的非平凡贡献一致。我们还提供了由推断族群分布导出的重加权参数样本集。",
+        "one_liner": "利用 GWTC-5 引力波观测构建不依赖强模型假设的双黑洞合并族群三维分布，揭示质量、质量比与有效自旋的相关结构及可能的多通道/等级合并迹象。",
+        "keywords": [
+          "双黑洞",
+          "引力波",
+          "GWTC-5",
+          "族群推断",
+          "有效自旋",
+          "质量比",
+          "等级合并",
+          "KDE"
+        ],
+        "importance": "normal",
+        "relevance": "low",
+        "relevance_reason": "论文属于引力波天文学中的双黑洞族群统计推断，以经典黑洞与引力波观测为对象；未涉及 AdS/CFT、全息对偶、量子引力或用户列出的全息研究支线。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2605.25705v2": {
+      "arxiv_id": "2605.25705",
+      "version": 2,
+      "title": "Ces\\`aro convergence of the high-order WKB method and its applications to black-hole overtones and long-lived modes",
+      "abstract": "We develop a fully automatic Mathematica implementation of the black-hole WKB method at very high orders based on the Bender-Wu algorithm, which in principle is limited only by memory and computational time, and show that when pushed to sufficiently high order and improved by diagonal Pad\\'e approximants, the method becomes efficient for two regimes which are usually regarded as difficult for the standard low-order WKB treatment: the first several overtones with n>l and the weakly damped quasinormal modes of massive fields in the parameter range where the effective potential retains a local maximum. At the same time, we show that this efficiency has a nontrivial limitation: for black-hole metrics belonging to the nonmoderate class, when higher coefficients of the near-horizon parametrization become large, the WKB sequence may exhibit an apparent convergence to values which are nevertheless far from the accurate quasinormal frequencies. Thus, numerical stabilization of the WKB output alone is not always a sufficient criterion of correctness. In all considered examples the diagonal or near-diagonal Pad\\'e approximants oscillate with order, while their Ces\\`aro means display monotonic behavior at sufficiently high orders. The Ces\\`aro mean may therefore serve as an internal WKB diagnostic for the convergence of the method.",
+      "authors": [
+        "Roman A. Konoplya",
+        "Jerzy Matyjasek",
+        "Alexander Zhidenko"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.832334+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2605.25705v2",
+      "pdf_url": "https://arxiv.org/pdf/2605.25705v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.93,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "非平衡/热化/输运/混沌/QNM"
+        ],
+        "title_zh": "高阶 WKB 方法的 Cesàro 收敛及其在黑洞泛音和长寿命模中的应用",
+        "abstract_zh": "我们开发了基于 Bender-Wu 算法的全自动 Mathematica 实现，用于极高阶黑洞 WKB 方法，其上限原则上仅受内存和计算时间限制。我们表明，当推到足够高阶并用对角 Padé 逼近改进后，该方法对两类通常难以用标准低阶 WKB 处理的区域变得有效：前几个 n>l 的泛音，以及有效势仍保持局域极大值参数范围内大质量场的弱阻尼准正规模。同时，我们指出这种有效性存在非平凡限制：对于属于非 moderate 类的黑洞度规，当近视界参数化的高阶系数变大时，WKB 序列可能表观收敛到与准确准正规模频率相差很远的值。因此，仅对 WKB 输出做数值稳定化并不总是正确性的充分判据。在所有考虑的例子中，对角或近对角 Padé 逼近随阶数振荡，而其 Cesàro 均值在足够高阶时表现单调，因此 Cesàro 均值可作为 WKB 方法收敛性的内部诊断。",
+        "one_liner": "提出高阶 WKB 的 Cesàro 收敛诊断，并用于黑洞泛音与长寿命准正规模，指出现有数值稳定性的局限。",
+        "keywords": [
+          "WKB 方法",
+          "黑洞准正规模",
+          "泛音",
+          "长寿命模",
+          "Padé 逼近",
+          "Cesàro 均值",
+          "Bender-Wu 算法",
+          "经典引力"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "该文研究黑洞准正规模的经典引力数值方法，与 QNM 标签直接相关；不涉及全息对偶或量子引力。",
+        "focus_tags": [
+          "QNM与非线性演化",
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2609.09926v2": {
+      "arxiv_id": "2609.09926",
+      "version": 2,
+      "title": "Prospects of electromagnetic follow-up of neutron star-black hole mergers in the LIGO-India era",
+      "abstract": "Neutron star-black hole (NSBH) mergers are promising multimessenger sources, but only a subset is expected to produce detectable electromagnetic (EM) counterparts, depending on the binary mass ratio, black hole (BH) spin, and neutron star (NS) equation of state (EoS). We investigate the prospects for detecting kilonova counterparts to NSBH mergers in the LIGO-India era using the Vera C. Rubin Observatory (Rubin). We simulate GW230529-motivated NSBH populations with two effective tidal deformability ranges, estimate gravitational-wave detections for the LHV (LIGO-Livingston, LIGO-Hanford, Virgo) and LHVA (LHV with LIGO-India at Aundha) detector networks, and model the detectability of the associated kilonova emission with Rubin. We find that adding LIGO-India approximately doubles the number of EM follow-ups, primarily by increasing the duty cycle and reducing the median sky-localization area, and notably increases the number of such detections at large distances. For fixed-exposure strategies, the EM detection rate saturates at exposure times of a few hundred seconds, reflecting the trade-off between depth and sky coverage. We therefore introduce an event-specific exposure-time optimization strategy based on the expected counterpart brightness and sky-localization area. With this strategy, the expected NSBH GW+EM detection rate per year is 4.01(-3.43,+9.27) for the optimistic and 0.88(-0.75,+2.02) for the conservative population with the LHVA network, compared to 1.34(-1.14,+3.09) and 0.28(-0.24,+0.65), respectively, for LHV. The required Rubin follow-up time remains within the expected Target-of-Opportunity allocation. These results show that in the next decade, a few such NSBH follow-ups may take place, with a fraction of them in the redshift range of about 0.1-0.2, which will not only be useful for measuring the Hubble constant but can also help us in probing the Hubble parameter.",
+      "authors": [
+        "Yogita Kumari",
+        "Kanchan Soni",
+        "Sanjit Mitra"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE"
+      ],
+      "updated": "2026-12-17T05:37:30.832616+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2609.09926v2",
+      "pdf_url": "https://arxiv.org/pdf/2609.09926v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.87,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [
+          "宇宙学/膜世界/其他"
+        ],
+        "title_zh": "LIGO-India 时代中子星-黑洞并合电磁对应体后随观测的前景",
+        "abstract_zh": "中子星-黑洞（NSBH）并合是有前景的多信使源，但只有一部分预期能产生可探测的电磁（EM）对应体，这取决于双星质量比、黑洞自旋和中子星状态方程（EoS）。我们研究在 LIGO-India 时代用 Vera C. Rubin 天文台（Rubin）探测 NSBH 并合千新星对应体的前景。我们模拟以 GW230529 为动机的两类有效潮汐形变度范围的 NSBH 族群，估算 LHV（LIGO-Livingston、LIGO-Hanford、Virgo）与 LHVA（含位于 Aundha 的 LIGO-India 的 LHV）探测器网络的引力波探测数，并建模 Rubin 对相关千新星辐射的可探测性。我们发现加入 LIGO-India 大约使电磁后随观测数量翻倍，主要通过提高占空比和减小中位天区定位面积，并显著增加远距离处的此类探测数。对于固定曝光时间策略，电磁探测率在数百秒曝光时间处饱和，反映深度与天区覆盖之间的权衡。因此我们引入基于预期对应体亮度和天区定位面积的事件特定曝光时间优化策略。采用该策略，LHVA 网络下乐观与保守族群每年预期的 NSBH 引力波+电磁联合探测率分别为 4.01(-3.43,+9.27) 和 0.88(-0.75,+2.02)，而 LHV 下分别为 1.34(-1.14,+3.09) 和 0.28(-0.24,+0.65)。所需的 Rubin 后随观测时间仍处于预期的 Target-of-Opportunity 配额之内。这些结果表明，在未来十年内可能发生数次此类 NSBH 后随观测，其中一部分位于红移约 0.1-0.2 的区间，这不仅有助于测量哈勃常数，还能帮助我们探测哈勃参数。",
+        "one_liner": "评估 LIGO-India 时代中子星-黑洞并合的千新星电磁对应体后随探测前景与联合探测率。",
+        "keywords": [
+          "NSBH 并合",
+          "引力波",
+          "电磁对应体",
+          "千新星",
+          "LIGO-India",
+          "Rubin 天文台",
+          "哈勃常数",
+          "多信使天文学"
+        ],
+        "importance": "normal",
+        "relevance": "low",
+        "relevance_reason": "该论文属经典引力/引力波天体物理观测前景研究，讨论 NSBH 并合的千新星电磁对应体与探测器网络，不涉及 AdS/CFT、全息、量子引力或量子信息；仅与用户'经典引力/广义相对论'支线边缘相关。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.18230v2": {
+      "arxiv_id": "2612.18230",
+      "version": 2,
+      "title": "Resolving the fold pair: matched filtering of gravitational waves lensed near caustics",
+      "abstract": "Resolving two closely spaced images is a classic problem of observation, from microscopy to astronomy, where the limit is set by diffraction in the instrument and quantified by the Rayleigh and Sparrow criteria. Gravitational-wave detectors cannot separate images on the sky, but they record the waveform in time, so lensed gravitational waves are resolved, if at all, in time. We study this for the two images that merge at a fold caustic, whose interference is described by the Airy-type uniform and transitional approximations. We ask when a matched-filter search can resolve the two images, and which waveform model describes the signal there. The answer is governed by a single parameter, ${R=\\Delta t_f/\\tau_c}$, the fold time delay in units of the width of the matched-filter autocorrelation of the source, the time-domain analogue of the point-spread function. We show that the signal-to-noise time series splits into two peaks at $R_c\\simeq0.65$ to $0.70$, well below $R=1$ and almost independently of the lens mass. Unlike in optics, the response is complex and the two images arrive with a relative Morse phase $\\pi/2$. We derive the threshold analytically as a Sparrow-type criterion: for equal images the peak splits in a pitchfork bifurcation, unequal images unfold it into a cusp, and the threshold rises as $r^{2/3}$ with the amplitude asymmetry $r$ of the images, which explains its weak dependence on the lens mass. Below the threshold, an unlensed template recovers the pair, but its source parameters are biased. A doublet of two geometric-optics images misses the diffraction of the pair: with free parameters it restores the signal-consistency test, but for $R\\lesssim2$ it returns biased lens parameters. The uniform approximation is needed for $R\\approx0.4$ to $4.4$ and for loud events, where the errors of both the doublet and the transitional approximation exceed the statistical error.",
+      "authors": [
+        "Anna Moreso Serra",
+        "Oleg Bulashenko"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.HE"
+      ],
+      "updated": "2026-12-17T05:37:30.833217+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2612.18230v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.18230v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.96,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "分辨折叠像对：近焦散引力波透镜的匹配滤波",
+        "abstract_zh": "分辨两个间距很小的像是从显微到天文观测中的经典问题，其极限由仪器衍射决定，并以瑞利判据和斯帕罗判据量化。引力波探测器无法在天球上分开像，但在时间上记录波形，因此透镜化引力波若能被分辨，也是在时间域中被分辨。本文研究在折叠焦散处合并的两个像，其干涉由 Airy 型一致近似和过渡近似描述。我们追问匹配滤波搜索何时能分辨两个像，以及哪种波形模型能描述该信号。答案由单一参数 R=Δt_f/τ_c 控制，即折叠时间延迟以源的时间域点扩散函数——匹配滤波自相关宽度——为单位。我们证明信噪比时间序列在 R_c≃0.65 至 0.70 处分裂为两个峰，远低于 R=1，且几乎与透镜质量无关。与光学不同，响应是复数的，两个像以相对 Morse 相位 π/2 到达。我们解析推导出作为斯帕罗型判据的阈值：对于等幅像，峰在叉式分岔中分裂；不等幅像将其展开为尖点分岔；阈值随像的幅度不对称度 r 按 r^{2/3} 增长，这解释了其对透镜质量的弱依赖。低于阈值时，未透镜化模板可恢复该像对，但源参数有偏。两个几何光学像组成的双重态会遗漏该像对的衍射：引入自由参数后可恢复信号一致性检验，但在 R≲2 时会返回有偏的透镜参数。对于 R≈0.4 至 4.4 以及高信噪比事件，需要一致近似，因为双重态和过渡近似的误差都超过统计误差。",
+        "one_liner": "研究折叠焦散附近透镜化引力波两像在时间域的匹配滤波分辨，给出由 R=Δt_f/τ_c 控制的斯帕罗型阈值及波形模型适用区间。",
+        "keywords": [
+          "引力波透镜",
+          "折叠焦散",
+          "匹配滤波",
+          "波光学衍射",
+          "Morse 相位",
+          "斯帕罗判据",
+          "一致近似"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "属于经典引力与引力波透镜/波光学方向，直接对应“经典引力/广义相对论”重点支线，但不涉及 AdS/CFT、全息或其他量子引力主题。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2604.19073v2": {
+      "arxiv_id": "2604.19073",
+      "version": 2,
+      "title": "A comprehensive framework for phase-coherent mapping of the gravitational-wave sky with pulsar timing arrays",
+      "abstract": "We present a practical implementation of a phase-coherent mapping technique for pulsar timing arrays that resolves the full complex polarisation state of the gravitational-wave sky as a function of direction and frequency. Unlike standard cross-correlation methods, this approach preserves the amplitude, phase, and polarisation of the signal in every sky pixel. The resulting maps constitute a compact, minimally processed summary of the data from which all subsequent analyses -- characterisation of a stochastic background, searches for anisotropy, and identification of individual sources -- can be derived within a single unified framework. Our implementation is fully compatible with established pulsar timing data analysis methods. We validate the framework through a series of realistic simulations with varying array configurations, noise properties, and signal types. We demonstrate robust recovery of source amplitudes and sky locations across different scenarios, and discuss the impact of polarisation leakage, noise, and direction-dependent array sensitivity on the recovery of astrophysical signals.",
+      "authors": [
+        "Ma{\\l}gorzata Cury{\\l}o",
+        "Eric Thrane",
+        "Paul D. Lasky",
+        "Dawson S. Gaynor"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.IM",
+        "gr-qc"
+      ],
+      "updated": "2026-12-17T05:37:30.833470+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "gr-qc",
+      "abs_url": "https://arxiv.org/abs/2604.19073v2",
+      "pdf_url": "https://arxiv.org/pdf/2604.19073v2",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.86,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "利用脉冲星计时阵列对引力波天空进行相位相干成像的综合框架",
+        "abstract_zh": "本文提出脉冲星计时阵列相位相干成像技术的实用实现，可按方向和频率分辨引力波天空的完整复偏振态。与标准互相关方法不同，该方法在每个天空像素中保留信号的振幅、相位和偏振；所得天图构成数据的紧凑且最小处理的总结，可用于随机背景表征、各向异性搜寻和单个源识别等后续分析。该实现与现有脉冲星计时数据分析方法兼容，并通过不同阵列配置、噪声性质和信号类型的模拟进行验证，展示了对源振幅和天空位置的稳健恢复，并讨论了偏振泄漏、噪声及方向依赖阵列灵敏度对天体物理信号恢复的影响。",
+        "one_liner": "提出一种面向脉冲星计时阵列的相位相干引力波天空成像框架，可在统一流程中保留并恢复天空方向与频率相关的振幅、相位和偏振信息。",
+        "keywords": [
+          "脉冲星计时阵列",
+          "引力波天空",
+          "相位相干成像",
+          "偏振",
+          "随机引力波背景",
+          "各向异性"
+        ],
+        "importance": "normal",
+        "relevance": "medium",
+        "relevance_reason": "该文属于引力波观测与数据分析的经典引力/引力波分支，与用户列出的“经典引力/广义相对论”重点标签相关；但不涉及AdS/CFT、全息或其他量子引力理论。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
+    },
+    "2612.25937v1": {
+      "arxiv_id": "2612.25937",
+      "version": 1,
+      "title": "A Massive Neutron Star Candidate in an Eccentric Binary Revealed by Gaia DR4",
+      "abstract": "Mass measurements of massive neutron stars constrain the dense-matter equation of state and inform their formation and evolution. Using Gaia DR4 non-single-star orbital solutions, we identify a massive neutron star candidate in the compact, eccentric binary Gaia DR4 870745967190617344 (G8707). Joint analysis of Gaia epoch astrometry, radial velocities, LAMOST spectroscopy, and broadband photometry reveals a star of mass $0.918^{+0.034}_{-0.022}\\,M_\\odot$ near the main-sequence turnoff. Assuming negligible companion light, we infer a dynamical companion mass of $2.217^{+0.189}_{-0.155}\\,M_\\odot$, an orbital period of $192.13^{+0.36}_{-0.35}$ days, and an eccentricity of $0.562^{+0.063}_{-0.064}$. Model comparisons strongly favor a dark companion, while the short outer orbital period poses evolutionary challenges for a close double-white-dwarf interpretation. G8707 stands out among reported Gaia neutron star candidates for its combination of high companion mass and a compact, eccentric orbit. If confirmed to host a neutron star, G8707 would offer a valuable opportunity to investigate massive neutron star birth masses and the survival of low-mass stellar companions through progenitor evolution and core collapse.",
+      "authors": [
+        "Bo Zhang",
+        "Zheng-Long Wang",
+        "Lei Feng",
+        "Yi-Zhong Fan"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "hep-ph"
+      ],
+      "updated": "2026-12-17T05:37:32.811556+00:00",
+      "published": "2026-12-17T00:00:00-05:00",
+      "source_category": "hep-ph",
+      "abs_url": "https://arxiv.org/abs/2612.25937v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25937v1",
+      "classification": {
+        "is_theoretical_holography": false,
+        "is_classical_gravity": true,
+        "confidence": 0.78,
+        "primary_topic": "经典引力/广义相对论",
+        "secondary_topics": [],
+        "title_zh": "Gaia DR4 揭示的一颗位于偏心双星中的大质量中子星候选体",
+        "abstract_zh": "该工作利用 Gaia DR4 非单星轨道解证认出一颗位于致密偏心双星 Gaia DR4 870745967190617344（G8707）中的大质量中子星候选体。结合 Gaia 历元天体测量、视向速度、LAMOST 光谱和宽带测光进行联合分析，得到主星质量为 0.918^{+0.034}_{-0.022} M⊙，接近主序转折点；在忽略伴星光的假设下，动力学伴星质量为 2.217^{+0.189}_{-0.155} M⊙，轨道周期为 192.13^{+0.36}_{-0.35} 天，偏心率为 0.562^{+0.063}_{-0.064}。模型比较强烈倾向于暗伴星，而较短的外轨道周期对近距双白矮星解释带来演化困难。G8707 因同时具有高质量伴星和致密偏心轨道而在已报道的 Gaia 中子星候选中较为突出；若确认其中子星性质，将为研究大质量中子星诞生质量以及低质量恒星伴星在前身星演化和核心坍缩中的存活提供机会。",
+        "one_liner": "利用 Gaia DR4 等联合数据发现一颗处于致密偏心双星中的约 2.22 M⊙ 暗伴星，作为大质量中子星候选体并给出轨道与质量测量。",
+        "keywords": [
+          "Gaia DR4",
+          "中子星候选体",
+          "大质量中子星",
+          "偏心双星",
+          "致密物质状态方程",
+          "恒星演化",
+          "核心坍缩",
+          "天体测量"
+        ],
+        "importance": "normal",
+        "relevance": "low",
+        "relevance_reason": "论文属于观测天体物理与致密星双星质量测量，涉及中子星和经典引力现象，但不涉及 AdS/CFT 全息、量子信息或用户列出的全息研究支线；与重点标签仅在“经典引力/广义相对论”大类上相关。",
+        "focus_tags": [
+          "经典引力/广义相对论"
+        ]
+      }
     }
   }
 }
